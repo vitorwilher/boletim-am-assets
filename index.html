@@ -3,199 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boletim AM — Materiais</title>
+<title>Boletim AM · Síntese das Newsletters, podcast e Estudos Especiais | Análise Macro</title>
+<meta name="description" content="A Síntese das Newsletters da Análise Macro, de segunda a sexta: o PDF e o podcast do dia, o acervo das edições e os Estudos Especiais.">
+<link rel="canonical" href="https://vitorwilher.github.io/boletim-am-assets/">
+<!-- Gerado por scripts/gera_indice.py: não edite à mão, rode o script. -->
 <style>
-  :root { color-scheme: light; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         max-width: 720px; margin: 0 auto; padding: 40px 20px; color: #111; line-height: 1.5; }
-  header { border-bottom: 2px solid #111; padding-bottom: 16px; margin-bottom: 24px; }
-  h1 { font-size: 26px; margin: 0; }
-  .sub { color: #666; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; }
-  h2 { font-size: 18px; margin-top: 32px; }
-  ul { list-style: none; padding: 0; }
-  li { margin: 10px 0; padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; }
-  a { color: #1a1a1a; text-decoration: none; font-weight: 600; }
-  a:hover { text-decoration: underline; }
-  .tag { display: inline-block; font-size: 12px; color: #888; }
-  footer { margin-top: 48px; color: #888; font-size: 13px; border-top: 1px solid #eee; padding-top: 16px; }
+:root{--paper:#FFFFFF;--paper2:#F7F9FC;--navy:#0A1A3C;--ink:#16202E;--ink-soft:#3A4757;--muted:#8894A5;
+--line:#E6EAF0;--blue:#1CA0D8;--blue-deep:#1D6FA8;--blue-soft:#E7F4FB;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",
+Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:16px}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+header.topo{border-bottom:1px solid var(--line);padding:22px 0}
+.marca{font-weight:800;color:var(--navy);letter-spacing:.3px}
+.marca span{color:var(--blue)}
+.hero{background:var(--paper2);border-bottom:1px solid var(--line);padding:40px 0 32px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-deep)}
+h1{font-size:32px;line-height:1.2;color:var(--navy);margin:8px 0 12px}
+.hero p{color:var(--ink-soft);margin:0 0 18px;max-width:640px}
+.ritmo{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.ritmo li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--ink-soft)}
+.botoes{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.cheio{background:var(--navy);color:#FFFFFF}
+.btn.borda{border:1.5px solid var(--navy);color:var(--navy);background:var(--paper)}
+h2{font-size:22px;color:var(--navy);margin:40px 0 6px}
+.nota{color:var(--muted);font-size:14px;margin:0 0 16px}
+.cartao{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--paper)}
+.cartao.destaque{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.cartao h3{margin:0 0 4px;font-size:18px;color:var(--navy)}
+.data{color:var(--muted);font-size:14px}
+.temas{margin:14px 0 4px;padding-left:20px;color:var(--ink-soft)}
+.temas li{margin:4px 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--blue-soft);color:var(--navy);
+text-decoration:none;font-weight:600;font-size:14px}
+.links a:hover,.lista a:hover,footer a:hover{text-decoration:underline}
+audio{width:100%;margin-top:14px}
+.grade{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.grade{grid-template-columns:1fr 1fr}}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:700;color:var(--navy);padding:4px 0}
+.lista{list-style:none;padding:0;margin:8px 0 0}
+.lista li{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--line)}
+.lista li:last-child{border-bottom:0}
+.lista .d{min-width:150px;color:var(--ink-soft);font-size:14px}
+.lista a{color:var(--blue-deep);font-weight:600;text-decoration:none;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--muted);font-size:14px}
+footer a{color:var(--ink-soft)}
 </style>
 </head>
 <body>
-<header>
-  <div class="sub">Análise Macro</div>
-  <h1>Boletim AM — Materiais da semana</h1>
-</header>
+<header class="topo"><div class="wrap"><div class="marca">Análise <span>Macro</span> · Boletim AM</div></div></header>
 
-<p>Página de materiais complementares do <strong>Boletim AM</strong>, a newsletter semanal da
-Análise Macro. Aqui ficam os PDFs de resumo e aprofundamento e os podcasts de cada edição.</p>
+<section class="hero"><div class="wrap">
+  <div class="kicker">Síntese das Newsletters</div>
+  <h1>O que importa em economia, mercado e IA, todo dia útil.</h1>
+  <p>Lemos as newsletters que contam e entregamos a síntese do dia em PDF e em podcast. Aqui ficam a edição mais
+  recente e todo o acervo, com acesso livre.</p>
+  <ul class="ritmo">
+    <li>Síntese e podcast de segunda a sexta</li>
+    <li>E-mail com o consolidado da semana aos sábados</li>
+  </ul>
+  <div class="botoes">
+    <a class="btn cheio" href="https://analisemacro.com.br/conteudo/sintese-das-newsletters/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">Receber a Síntese por e-mail</a>
+    <a class="btn borda" href="https://analisemacro.com.br/boletim-am/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">Assinar o Boletim AM</a>
+  </div>
+</div></section>
 
-<h2>Edição #218 — 6 de dezembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-12-05.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-12-05.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
+<main class="wrap">
+  <h2>Edição mais recente</h2>
+  <p class="nota">sábado, 5 de dezembro de 2026 · podcast de 11 min</p>
+  <div class="cartao destaque">
+    <h3>Síntese de 5 de dezembro de 2026</h3>
+    <ul class="temas"><li>Brasil: PIB cai, Trabuco chega e a Selic fica onde está</li><li>Independência do Banco Central e dominância fiscal</li><li>Bitcoin em queda, cripto quântica e stablecoin dos bancos brasileiros</li><li>A morte de Buffett e a conta dos earnings</li><li>Capacidade cresce, laboratórios pedem freio</li><li>Agentes chegam ao consumidor</li></ul>
+    <div class="links"><a href="digests/resumo-2026-12-05.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-12-05.mp3">Podcast</a></div>
+    <audio controls preload="none" src="podcasts/podcast-2026-12-05.mp3"></audio>
+  </div>
 
-<h2>Edição #217 — 29 de novembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-11-28.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-11-28.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
+  <h2>Estudos Especiais</h2><p class="nota">Pesquisa própria da Análise Macro, com dado brasileiro e método aberto. O PDF é enviado por e-mail.</p><div class="grade"><div class="cartao"><div class="kicker">Estudos Especiais Nº 02</div><h3>Índice Trabuco de Incerteza Fiscal: como medir, dia a dia, o que a mídia leu na escolha do ministro</h3><div class="data">dezembro de 2026</div><div class="links"><a href="https://analisemacro.com.br/conteudo/estudos-especiais/n02-indice-trabuco/?utm_source=github&utm_medium=boletim-am-assets&utm_campaign=sintese">Baixar o estudo</a></div></div><div class="cartao"><div class="kicker">Estudos Especiais Nº 01</div><h3>O mercado erra a inflação do ano seguinte, e o erro tem lado</h3><div class="data">novembro de 2026</div><div class="links"><a href="https://analisemacro.com.br/conteudo/estudos-especiais/n01-mercado-erra-inflacao/?utm_source=github&utm_medium=boletim-am-assets&utm_campaign=sintese">Baixar o estudo</a></div></div></div><p class="nota" style="margin-top:12px"><a href="https://analisemacro.com.br/conteudo/estudos-especiais/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">Ver todos os Estudos Especiais</a></p>
 
-<h2>Edição #216 — 22 de novembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-11-21.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-11-21.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
+  <h2>Acervo</h2>
+  <p class="nota">34 edições publicadas desde 6 de junho de 2026.</p>
+  <details open><summary>Novembro de 2026 · 5 edições</summary><ul class="lista"><li><span class="d">sábado, 28 de novembro de 2026</span><a href="digests/resumo-2026-11-28.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-11-28.mp3">Podcast</a></li><li><span class="d">sábado, 21 de novembro de 2026</span><a href="digests/resumo-2026-11-21.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-11-21.mp3">Podcast</a></li><li><span class="d">sábado, 14 de novembro de 2026</span><a href="digests/resumo-2026-11-14.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-11-14.mp3">Podcast</a><a href="digests/aprofundamento-2026-11-15-modelos-de-fundao-para-dados-tabulares.pdf">Aprofundamento: Modelos de fundação para dados tabulares</a></li><li><span class="d">sábado, 7 de novembro de 2026</span><a href="digests/resumo-2026-11-07.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-11-07.mp3">Podcast</a></li><li><span class="d">domingo, 1 de novembro de 2026</span><a href="podcasts/podcast-2026-11-01.mp3">Podcast</a></li></ul></details><details><summary>Outubro de 2026 · 5 edições</summary><ul class="lista"><li><span class="d">sábado, 31 de outubro de 2026</span><a href="digests/resumo-2026-10-31.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-10-31.mp3">Podcast</a></li><li><span class="d">domingo, 25 de outubro de 2026</span><a href="digests/resumo-2026-10-25.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-10-25.mp3">Podcast</a></li><li><span class="d">domingo, 18 de outubro de 2026</span><a href="digests/resumo-2026-10-18.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-10-18.mp3">Podcast</a></li><li><span class="d">domingo, 11 de outubro de 2026</span><a href="podcasts/podcast-2026-10-11.mp3">Podcast</a></li><li><span class="d">sábado, 3 de outubro de 2026</span><a href="digests/resumo-2026-10-03.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-10-03.mp3">Podcast</a></li></ul></details><details><summary>Setembro de 2026 · 6 edições</summary><ul class="lista"><li><span class="d">domingo, 27 de setembro de 2026</span><a href="digests/resumo-2026-09-27.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-09-27.mp3">Podcast</a></li><li><span class="d">domingo, 20 de setembro de 2026</span><a href="podcasts/podcast-2026-09-20.mp3">Podcast</a></li><li><span class="d">sábado, 19 de setembro de 2026</span><a href="digests/resumo-2026-09-19.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-09-19.mp3">Podcast</a></li><li><span class="d">terça, 15 de setembro de 2026</span><a href="podcasts/podcast-2026-09-15.mp3">Podcast</a></li><li><span class="d">domingo, 13 de setembro de 2026</span><a href="digests/resumo-2026-09-13.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-09-13.mp3">Podcast</a></li><li><span class="d">domingo, 6 de setembro de 2026</span><a href="digests/resumo-2026-09-06.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-09-06.mp3">Podcast</a><a href="digests/aprofundamento-2026-09-06-coding-agents-e-o-novo-workflow-de-engenharia-de-s.pdf">Aprofundamento: Coding agents e o novo workflow de engenharia de software</a></li></ul></details><details><summary>Agosto de 2026 · 5 edições</summary><ul class="lista"><li><span class="d">domingo, 30 de agosto de 2026</span><a href="digests/resumo-2026-08-30.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-08-30.mp3">Podcast</a></li><li><span class="d">domingo, 23 de agosto de 2026</span><a href="digests/resumo-2026-08-23.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-08-23.mp3">Podcast</a></li><li><span class="d">domingo, 16 de agosto de 2026</span><a href="digests/resumo-2026-08-16.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-08-16.mp3">Podcast</a></li><li><span class="d">domingo, 9 de agosto de 2026</span><a href="digests/resumo-2026-08-09.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-08-09.mp3">Podcast</a></li><li><span class="d">domingo, 2 de agosto de 2026</span><a href="digests/resumo-2026-08-02.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-08-02.mp3">Podcast</a></li></ul></details><details><summary>Julho de 2026 · 5 edições</summary><ul class="lista"><li><span class="d">domingo, 26 de julho de 2026</span><a href="digests/resumo-2026-07-26.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-07-26.mp3">Podcast</a></li><li><span class="d">domingo, 19 de julho de 2026</span><a href="podcasts/podcast-2026-07-19.mp3">Podcast</a></li><li><span class="d">sábado, 18 de julho de 2026</span><a href="digests/resumo-2026-07-18.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-07-18.mp3">Podcast</a></li><li><span class="d">domingo, 12 de julho de 2026</span><a href="digests/resumo-2026-07-12.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-07-12.mp3">Podcast</a></li><li><span class="d">domingo, 5 de julho de 2026</span><a href="digests/resumo-2026-07-05.pdf">Síntese em PDF</a><a href="podcasts/boletim-197.mp3">Podcast</a><a href="podcasts/podcast-2026-07-05.mp3">Podcast (versão 2)</a><a href="digests/aprofundamento-2026-07-05-governo-ia-e-a-nova-era-do-controle-estatal-sobre-.pdf">Aprofundamento: Governo, IA e o controle estatal sobre modelos de fronteira</a></li></ul></details><details><summary>Junho de 2026 · 7 edições</summary><ul class="lista"><li><span class="d">segunda, 29 de junho de 2026</span><a href="podcasts/podcast-2026-06-29.mp3">Podcast</a></li><li><span class="d">domingo, 28 de junho de 2026</span><a href="digests/resumo-2026-06-28.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-06-28.mp3">Podcast</a></li><li><span class="d">segunda, 22 de junho de 2026</span><a href="podcasts/podcast-2026-06-22.mp3">Podcast</a></li><li><span class="d">domingo, 21 de junho de 2026</span><a href="digests/resumo-2026-06-21.pdf">Síntese em PDF</a><a href="podcasts/boletim-195.mp3">Podcast</a><a href="digests/aprofundamento-2026-06-21-economia-dos-tokens-gastos-explodem-roi-cobrado.pdf">Aprofundamento: Economia dos tokens: gastos explodem, ROI é cobrado</a></li><li><span class="d">terça, 16 de junho de 2026</span><a href="digests/resumo-2026-06-16.pdf">Síntese em PDF</a><a href="podcasts/podcast-2026-06-16.mp3">Podcast</a></li><li><span class="d">domingo, 14 de junho de 2026</span><a href="digests/resumo-2026-06-14.pdf">Síntese em PDF</a><a href="podcasts/boletim-194.mp3">Podcast</a><a href="podcasts/podcast-2026-06-14.mp3">Podcast (versão 2)</a><a href="digests/aprofundamento-2026-06-14-anthropic-mythosfable-e-a-tese-da-auto-melhoria-da.pdf">Aprofundamento: Anthropic, Mythos/Fable e a tese da auto-melhoria da IA</a><a href="digests/aprofundamento-2026-06-14-infraestrutura-fsica-da-ia-chips-energia-e-bateria.pdf">Aprofundamento: Infraestrutura física da IA: chips, energia e baterias</a></li><li><span class="d">sábado, 6 de junho de 2026</span><a href="digests/resumo-2026-06-06.pdf">Síntese em PDF</a><a href="podcasts/boletim-193.m4a">Podcast</a><a href="digests/aprofundamento-2026-06-06-avano-e-custos-da-fronteira-em-modelos-de-ia.pdf">Aprofundamento: Avanço e custos da fronteira em modelos de IA</a></li></ul></details>
+</main>
 
-<h2>Edição #215 — 15 de novembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-11-14.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🔎 <a href="digests/aprofundamento-2026-11-15-modelos-de-fundao-para-dados-tabulares.pdf">Aprofundamento: modelos de fundação para dados tabulares (PDF)</a> <span class="tag">dossiê do tema</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-11-14.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #214 — 8 de novembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-11-07.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-11-07.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #213 — 1 de novembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-10-31.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-10-31.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #212 — 25 de outubro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-10-25.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-10-25.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #211 — 18 de outubro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-10-18.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-10-18.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #210 — 4 de outubro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-10-03.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-10-03.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #209 — 27 de setembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-09-27.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-09-27.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #208 — 20 de setembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-09-19.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-09-19.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #207 — 13 de setembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-09-13.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-09-13.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #206 — 6 de setembro de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-09-06.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-09-06.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-  <li>🔎 <a href="digests/aprofundamento-2026-09-06-coding-agents-e-o-novo-workflow-de-engenharia-de-s.pdf">Aprofundamento: coding agents e o novo workflow de engenharia (PDF)</a> <span class="tag">dossiê do tema</span></li>
-</ul>
-
-<h2>Edição #205 — 30 de agosto de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-08-30.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-08-30.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #204 — 23 de agosto de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-08-23.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-08-23.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #203 — 16 de agosto de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-08-16.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-08-16.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #202 — 9 de agosto de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-08-09.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-08-09.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #201 — 2 de agosto de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-08-02.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-08-02.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #200 — 26 de julho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-07-26.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-07-26.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #199 — 19 de julho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-07-18.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-07-19.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #198 — 12 de julho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-07-12.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-07-12.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #197 — 5 de julho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-07-05.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>📄 <a href="digests/aprofundamento-2026-07-05-governo-ia-e-a-nova-era-do-controle-estatal-sobre-.pdf">Aprofundamento: Governo, IA e o controle estatal sobre modelos de fronteira (PDF)</a> <span class="tag">dossiê da semana</span></li>
-  <li>🎧 <a href="podcasts/boletim-197.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #196 — 28 de junho de 2026</h2>
-<ul>
-  <li>📊 <a href="https://vitorwilher.github.io/anthropic-academy-cursos/projetos/sentimento-copom/slides.html">Slides do projeto Sentimento COPOM</a> <span class="tag">edição especial · Imersão Claude Code</span></li>
-  <li>📄 <a href="https://vitorwilher.github.io/research/sentimento-copom.html">Working paper: Sentimento COPOM — Índice de Tom das atas com três LLMs</a> <span class="tag">portfólio · PDF para download</span></li>
-  <li>📄 <a href="digests/resumo-2026-06-28.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🎧 <a href="podcasts/podcast-2026-06-28.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #195 — 21 de junho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-06-21.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🔍 <a href="digests/aprofundamento-2026-06-21-economia-dos-tokens-gastos-explodem-roi-cobrado.pdf">Aprofundamento: Economia dos tokens — gastos explodem, ROI é cobrado (PDF)</a></li>
-  <li>🎧 <a href="podcasts/boletim-195.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #194 — 14 de junho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-06-14.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🔍 <a href="digests/aprofundamento-2026-06-14-anthropic-mythosfable-e-a-tese-da-auto-melhoria-da.pdf">Aprofundamento: Anthropic, Mythos/Fable e a tese da auto-melhoria da IA (PDF)</a></li>
-  <li>🔍 <a href="digests/aprofundamento-2026-06-14-infraestrutura-fsica-da-ia-chips-energia-e-bateria.pdf">Aprofundamento: Infraestrutura física da IA — chips, energia e baterias (PDF)</a></li>
-  <li>🎧 <a href="podcasts/boletim-194.mp3">Podcast da semana (áudio)</a> <span class="tag">gerado a partir do digest</span></li>
-</ul>
-
-<h2>Edição #193 — 7 de junho de 2026</h2>
-<ul>
-  <li>📄 <a href="digests/resumo-2026-06-06.pdf">Resumo da semana (PDF)</a> <span class="tag">digest de newsletters</span></li>
-  <li>🔍 <a href="digests/aprofundamento-2026-06-06-avano-e-custos-da-fronteira-em-modelos-de-ia.pdf">Aprofundamento: Avanço e custos da fronteira em modelos de IA (PDF)</a></li>
-  <li>🎧 <a href="podcasts/boletim-193.m4a">Podcast: “A inteligência artificial virou indústria pesada” (áudio)</a> <span class="tag">gerado no NotebookLM</span></li>
-</ul>
-
-<footer>
-  A verdade está nos dados. · <a href="https://analisemacro.com.br">analisemacro.com.br</a>
-</footer>
+<footer><div class="wrap">
+  A verdade está nos dados. ·
+  <a href="https://analisemacro.com.br/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">analisemacro.com.br</a> ·
+  <a href="https://analisemacro.com.br/boletim-am/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">Boletim AM</a> ·
+  <a href="https://analisemacro.com.br/conteudo/sintese-das-newsletters/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">Síntese das Newsletters</a> ·
+  <a href="https://analisemacro.com.br/conteudo/estudos-especiais/?utm_source=github&amp;utm_medium=boletim-am-assets&amp;utm_campaign=sintese">Estudos Especiais</a>
+  <div style="margin-top:6px">Página atualizada em 11/12/2026 a partir das pastas deste repositório.</div>
+</div></footer>
 </body>
 </html>
