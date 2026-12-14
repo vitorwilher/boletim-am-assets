@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-14",
+  "edicao": "diaria-2026-12-14",
+  "gerado_em": "2026-12-14T10:17:04+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-14.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-14.mp3",
+  "fatos": [
+    {
+      "fato": "Núcleo do CPI dos EUA acelerou para 2,9% YoY em novembro, ante 2,6% em setembro, enquanto o headline ficou estável em 3,7% segurado por queda de 8,6% na gasolina",
+      "numero": "2,9% YoY",
+      "fonte": "Gianluca Benigno Reports",
+      "data": "2026-12-14",
+      "categoria": "MAC",
+      "gancho": "O núcleo da inflação americana voltou a acelerar enquanto a manchete esconde o movimento",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de linhas comparando CPI cheio (3,7%) e núcleo (2,9%) ao longo de 2025 e 2026, com destaque para o descolamento em novembro"
+      }
+    },
+    {
+      "fato": "Modelo DSGE do Fed de NY revisou o PIB dos EUA em 2026 de 1,2% para 2,6% (Q4/Q4) e elevou r* estimado para 3,1% em 2026, com núcleo do PCE em 2,6% em 2027",
+      "numero": "r* de 3,1% em 2026",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-11",
+      "categoria": "ECO",
+      "gancho": "Quando o próprio modelo do Fed sobe o juro neutro, o espaço para cortar juros encolhe",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo mostrando as revisões do DSGE: PIB, núcleo do PCE e r*, com explicação do que cada número implica para a curva de juros"
+      }
+    },
+    {
+      "fato": "Pesquisa do Fed mostra que a exposição média a tarifas subiu de 1% para quase 5% ao longo de 2025 e já adicionou cerca de 1% ao índice de preços da cesta média até dezembro",
+      "numero": "cerca de 1% de impacto no CPI",
+      "fonte": "FEDS Notes",
+      "data": "2026-12-11",
+      "categoria": "MAC",
+      "gancho": "O pass-through das tarifas americanas foi lento, mas ainda tem combustível a liberar em 2027",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras mostrando a evolução da exposição tarifária (1% a 5%) e o impacto acumulado de 1% nos preços ao consumidor"
+      }
+    },
+    {
+      "fato": "Nebius caiu cerca de 14% após a Nvidia sinalizar que estuda alugar sistemas completos às neoclouds em vez de vender chips",
+      "numero": "queda de 14%",
+      "fonte": "TechDrops",
+      "data": "2026-12-14",
+      "categoria": "MER",
+      "gancho": "Uma mudança de modelo de negócio da Nvidia derrubou uma neocloud em um pregão",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa em contraste entre venda tradicional de GPUs e modelo de aluguel, com impacto imediato no preço de Nebius"
+      }
+    },
+    {
+      "fato": "Vagas que pedem competências de IA no Brasil chegaram a 182 mil em 2025, com participação subindo de 1,1% para 3,6%, e engenheiro de IA lidera salários entre R$ 19,5 mil e R$ 27,1 mil",
+      "numero": "182 mil vagas e 3,6% de participação",
+      "fonte": "Data Hackers",
+      "data": "2026-12-14",
+      "categoria": "DAD",
+      "gancho": "A participação de vagas que exigem IA no Brasil mais que triplicou em um ano",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Carrossel mostrando o salto das vagas (1,1% para 3,6%), total de 182 mil posições e ranking de salários por cargo"
+      }
+    },
+    {
+      "fato": "Amazon liberou Ergo, LLM de 1,1 trilhão de parâmetros com pesos abertos e licença comercial até US$ 20 milhões de receita, segundo entre open-weights no Intelligence Index v5.0.2",
+      "numero": "1,1 trilhão de parâmetros",
+      "fonte": "The Batch",
+      "data": "2026-12-14",
+      "categoria": "IA",
+      "gancho": "A corrida dos modelos abertos ganhou um novo gigante com teto de receita embutido na licença",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Ranking do Intelligence Index v5.0.2 destacando Ergo em segundo e detalhando o limite de US$ 20 milhões da licença"
+      }
+    },
+    {
+      "fato": "Uma varredura com modelos de linguagem encontrou cerca de 900 papers científicos com números idênticos gerados a partir da seed fixa 42",
+      "numero": "cerca de 900 papers",
+      "fonte": "Scott Cunningham Mixtape",
+      "data": "2026-12-14",
+      "categoria": "EST",
+      "gancho": "Quando o acaso vira assinatura, a seed 42 denuncia fabricação de dados em massa",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa sobre como LLMs viraram ferramenta de auditoria de integridade científica, com destaque para a seed 42"
+      }
+    }
+  ],
+  "descartados": 1
+}

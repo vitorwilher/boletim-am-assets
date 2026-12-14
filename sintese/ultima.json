@@ -1,16 +1,17 @@
 {
-  "data": "2026-12-13",
-  "data_br": "13/12/2026",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-13.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-13.mp3",
-  "duracao_min": 10,
+  "data": "2026-12-14",
+  "data_br": "14/12/2026",
+  "tipo": "diaria",
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-14.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-14.mp3",
+  "duracao_min": 6,
   "temas": [
-    "Super-quarta: Fed aperta, Copom segura",
-    "Fiscal brasileiro: um nome não resolve a trajetória",
-    "Bitcoin: o pânico que veio do futuro",
-    "Capex de IA, resultados e consolidação",
-    "Capacidades e laboratórios: Dario Amodei na capa",
-    "Agentes e segurança: criptografia e governança"
+    "Inflação e política monetária nos EUA",
+    "Tarifas e preços ao consumidor",
+    "Reconfiguração do negócio de GPUs",
+    "Brasil e fluxos corporativos",
+    "Novos modelos e governança",
+    "Mercado de trabalho e produto"
   ],
-  "atualizado_em": "2026-12-13T03:14:25+00:00"
+  "atualizado_em": "2026-12-14T10:17:04+00:00"
 }
