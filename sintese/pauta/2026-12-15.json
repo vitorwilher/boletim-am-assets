@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-15",
+  "edicao": "diaria-2026-12-15",
+  "gerado_em": "2026-12-15T10:17:36+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-15.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-15.mp3",
+  "fatos": [
+    {
+      "fato": "Renda per capita do Brasil saiu de acima da média mundial em 1980 para 20% abaixo hoje",
+      "numero": "20% abaixo",
+      "fonte": "Daily Brew",
+      "data": "2026-12-15",
+      "categoria": "MAC",
+      "gancho": "Quatro décadas depois, o Brasil assiste o mundo passar na frente",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de linha comparando renda per capita do Brasil vs média mundial de 1980 a 2026, destacando o cruzamento"
+      }
+    },
+    {
+      "fato": "Modelo semiestrutural com agentes de IA prescreve TPM chilena em 4,75% contra expectativa de manutenção em 4,50%, com juro real ex-ante de 0,97% versus r* de 1,0%",
+      "numero": "4,75% vs 4,50%",
+      "fonte": "The Cool Assessor",
+      "data": "2026-12-15",
+      "categoria": "ECO",
+      "gancho": "Quando o modelo diverge do Copom, quem tem razão",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passos explicando inputs (IMACEC -1,7%, desemprego 10,0%, inflação acima da meta), r* vs juro real e a prescrição do modelo"
+      }
+    },
+    {
+      "fato": "Sob trajetória da Focus chilena, inflação projetada fica em 3,39% em 2027 e 3,18% no 4T2028, acima da meta de 3%",
+      "numero": "3,39% em 2027 e 3,18% em 2028 vs meta de 3%",
+      "fonte": "The Cool Assessor",
+      "data": "2026-12-15",
+      "categoria": "ECO",
+      "gancho": "O mercado chileno está precificando corte demais",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de projeção de inflação até 2028 com linha da meta de 3% e sombreamento no desvio"
+      }
+    },
+    {
+      "fato": "Participação dos 1% de tarefas mais comuns no Claude caiu de 32% para 26% entre out/2024 e out/2026, com mais de 200 tarefas novas em uso recorrente",
+      "numero": "de 32% para 26%",
+      "fonte": "Anthropic Economics",
+      "data": "2026-12-15",
+      "categoria": "IA",
+      "gancho": "A IA está deixando de ser ferramenta de nicho e virando canivete suíço",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras comparando concentração das top 1% tarefas em 2024 vs 2026"
+      }
+    },
+    {
+      "fato": "Produtividade do trabalho nos EUA cresce 2,8% ao ano desde 2023, mais que o dobro da média 2012-2019, e IA teria adicionado 0,3 a 1,0 p.p. ao avanço anual desde 2025",
+      "numero": "2,8% ao ano; +0,3 a 1,0 p.p.",
+      "fonte": "Anthropic Economics",
+      "data": "2026-12-15",
+      "categoria": "MAC",
+      "gancho": "Será que estamos vendo o choque de produtividade da IA aparecer nos dados",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Slides com crescimento da produtividade nos EUA, comparação com 2012-2019, decomposição do efeito IA e implicações para juro neutro"
+      }
+    },
+    {
+      "fato": "Risk Rating 2.0 do NFIP derrubou apólices de seguro de enchente nos EUA de 3,37 milhões para 2,90 milhões entre 2021 e 2025, queda de 14%",
+      "numero": "queda de 14%, de 3,37 mi para 2,90 mi",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-15",
+      "categoria": "EST",
+      "gancho": "Precificar risco corretamente pode esvaziar o mercado que deveria proteger",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa curta contrastando intuição de seguro ideal com queda maior em comunidades de baixa renda e saída em imóveis de alto risco"
+      }
+    },
+    {
+      "fato": "Participação de sessões de código no Claude Code caiu de 56% para 45% entre maio e outubro de 2026, enquanto documentos e análises subiram de 19% para 23%",
+      "numero": "código 56% para 45%; documentos 19% para 23%",
+      "fonte": "Anthropic Economics",
+      "data": "2026-12-15",
+      "categoria": "IA",
+      "gancho": "Ferramenta de programador virou plataforma de analista",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de área empilhada mostrando mix de uso do Claude Code entre maio e outubro de 2026"
+      }
+    }
+  ],
+  "descartados": 1
+}

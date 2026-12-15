@@ -1,17 +1,17 @@
 {
-  "data": "2026-12-14",
-  "data_br": "14/12/2026",
+  "data": "2026-12-15",
+  "data_br": "15/12/2026",
   "tipo": "diaria",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-14.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-14.mp3",
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-15.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-15.mp3",
   "duracao_min": 6,
   "temas": [
-    "Inflação e política monetária nos EUA",
-    "Tarifas e preços ao consumidor",
-    "Reconfiguração do negócio de GPUs",
-    "Brasil e fluxos corporativos",
-    "Novos modelos e governança",
-    "Mercado de trabalho e produto"
+    "Brasil atrás da média mundial",
+    "Política monetária no Chile e divergência modelo-mercado",
+    "Difusão da IA: dados da Anthropic",
+    "Produtividade em setores expostos à IA",
+    "Seguro de enchente e seleção adversa",
+    "História da visualização"
   ],
-  "atualizado_em": "2026-12-14T10:17:04+00:00"
+  "atualizado_em": "2026-12-15T10:17:36+00:00"
 }
