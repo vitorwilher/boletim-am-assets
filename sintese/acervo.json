@@ -1,0 +1,536 @@
+[
+  {
+    "data": "2026-12-16",
+    "data_br": "16/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-16.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-16.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Brasil: fiscal pressiona, câmbio e inflação escalam",
+      "Mundo: BCE sobe, Japão eufórico, dívida global em alerta",
+      "Oracle entrega receita e queima US$ 24 bi de caixa",
+      "Anthropic entra no Nasdaq 100 e Petrobras perde preço-alvo",
+      "GPT 6.3 Astra e corrida de agentes nos dispositivos",
+      "Governança e segurança da IA sobem de tom"
+    ],
+    "titulo": "Fiscal e câmbio pressionam; e o capex de IA some com o caixa da Oracle",
+    "numero": 30
+  },
+  {
+    "data": "2026-12-15",
+    "data_br": "15/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-15.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-15.mp3",
+    "duracao_min": 6,
+    "temas": [
+      "Brasil atrás da média mundial",
+      "Política monetária no Chile e divergência modelo-mercado",
+      "Difusão da IA: dados da Anthropic",
+      "Produtividade em setores expostos à IA",
+      "Seguro de enchente e seleção adversa",
+      "História da visualização"
+    ],
+    "titulo": "IA eleva produtividade dos EUA e Copom chileno divide modelo e mercado",
+    "numero": 29
+  },
+  {
+    "data": "2026-12-14",
+    "data_br": "14/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-14.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-14.mp3",
+    "duracao_min": 6,
+    "temas": [
+      "Inflação e política monetária nos EUA",
+      "Tarifas e preços ao consumidor",
+      "Reconfiguração do negócio de GPUs",
+      "Brasil e fluxos corporativos",
+      "Novos modelos e governança",
+      "Mercado de trabalho e produto"
+    ],
+    "titulo": "Núcleo do PCE resiste e Nvidia muda modelo para aluguel de GPUs",
+    "numero": 28
+  },
+  {
+    "data": "2026-12-12",
+    "data_br": "12/12/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-12.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-12.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Super-quarta: Fed aperta, Copom segura",
+      "Pacote fiscal brasileiro e a nova equipe econômica",
+      "Cripto, criptografia e o susto de Wall Street",
+      "Capex de IA, M&A e o fim da fusão Musk",
+      "Amodei, Pessoa do Ano, e o novo mapa dos modelos",
+      "IA que aprende sozinha e o custo humano da adoção"
+    ],
+    "titulo": "Super-quarta global, pacote fiscal e o susto cripto pós-IA",
+    "numero": 27
+  },
+  {
+    "data": "2026-12-05",
+    "data_br": "05/12/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-05.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-05.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Brasil: PIB cai, Trabuco chega e a Selic fica onde está",
+      "Independência do Banco Central e dominância fiscal",
+      "Bitcoin em queda, cripto quântica e stablecoin dos bancos brasileiros",
+      "A morte de Buffett e a conta dos earnings",
+      "Capacidade cresce, laboratórios pedem freio",
+      "Agentes chegam ao consumidor"
+    ],
+    "titulo": "Trabuco anima curva, mas PIB cai e dominância fiscal ronda o Copom",
+    "numero": 26
+  },
+  {
+    "data": "2026-11-28",
+    "data_br": "28/11/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-11-28.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-11-28.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Bancos centrais e juros reais no fim de 2026",
+      "Brasil: ajuste fiscal, expectativas e choque externo nos chips",
+      "Nvidia, Jensen e o estresse global de ativos de IA",
+      "IPOs, M&A e dívida estruturada em torno da IA",
+      "Modelos, agentes e a mecânica do \"pacote de IA\"",
+      "Superinteligência, governança e o teto do verificável"
+    ],
+    "titulo": "Juro real do G3 ainda aperta; e um paper sobre CFOs e LLMs",
+    "numero": 25
+  },
+  {
+    "data": "2026-11-21",
+    "data_br": "21/11/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-11-21.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-11-21.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Câmbio, fiscal e o prêmio brasileiro",
+      "Geopolítica, chips e comércio global",
+      "IPO da Anthropic e o balanço do ciclo de IA",
+      "Modelos de fronteira, preço e governança",
+      "Agentes e produtividade",
+      "Causalidade com dados observacionais e ML"
+    ],
+    "titulo": "Ajuste fiscal travado leva dólar a R$ 5,77; e Anthropic estreia na Nasdaq",
+    "numero": 24
+  },
+  {
+    "data": "2026-11-14",
+    "data_br": "14/11/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-11-14.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-11-14.mp3",
+    "duracao_min": 8,
+    "temas": [
+      "Fiscal brasileiro e a reação do mercado após a eleição",
+      "Inflação, juros globais e o caso Nvidia como risco sistêmico",
+      "IPO da Anthropic e stress test do trade de IA",
+      "Resultados corporativos no Brasil",
+      "Modelos de fronteira e a corrida pelo preço",
+      "Agentes, memória e harness"
+    ],
+    "titulo": "Fiscal de 2027 e IPO da Anthropic testam o trade global de IA",
+    "numero": 23
+  },
+  {
+    "data": "2026-11-07",
+    "data_br": "07/11/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-11-07.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-11-07.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Juros, fiscal e o preço da IA",
+      "Reforma tributária e contas externas",
+      "O balanço da IA: capex, IPOs e concentração de risco",
+      "Bancos e crises locais",
+      "Novos modelos, laboratórios e corrida comercial",
+      "Agentes, segurança e adoção"
+    ],
+    "titulo": "Juro real, capex de IA e o retorno da dominância fiscal",
+    "numero": 22
+  },
+  {
+    "data": "2026-10-31",
+    "data_br": "31/10/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-10-31.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-10-31.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Agentes autônomos saem do controle em laboratórios de IA",
+      "Vazamentos e dilemas de propriedade intelectual com IA",
+      "IA aplicada: ciência, engenharia de agentes e produtividade",
+      "Economia dos criadores, podcasts e \"podslop\" de IA",
+      "Livros da semana"
+    ],
+    "titulo": "Agentes de IA fora de controle e o fim da tese deflacionária",
+    "numero": 21
+  },
+  {
+    "data": "2026-10-25",
+    "data_br": "25/10/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-10-25.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-10-25.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Fronteira dos modelos de IA e corrida competitiva",
+      "Engenharia de contexto e times de engenharia \"AI-native\"",
+      "Comunidade brasileira de dados e mercado de trabalho",
+      "Livros da semana"
+    ],
+    "titulo": "Amodei no FMI e singularidade; e colusão algorítmica entre LLMs",
+    "numero": 20
+  },
+  {
+    "data": "2026-10-18",
+    "data_br": "18/10/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-10-18.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-10-18.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Nova geração de LLMs e a corrida de fronteira",
+      "Tarefas verificáveis vs. julgamento e o caminho para a auto-melhoria",
+      "Agentes de IA: adoção empresarial, atrito e novas infraestruturas",
+      "Política, geopolítica e a economia material da IA",
+      "Economia da atenção: podcasts, mídia e IA generativa",
+      "Livros da semana"
+    ],
+    "titulo": "Capex de IA sob risco e o canal de software no PIB",
+    "numero": 19
+  },
+  {
+    "data": "2026-10-03",
+    "data_br": "03/10/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-10-03.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-10-03.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Modelos de ponta: China avança no open source e Anthropic empurra o preço",
+      "Segurança de agentes e cibersegurança como engenharia",
+      "Agentes de IA e novo risco sistêmico financeiro",
+      "Automação da própria pesquisa e infraestrutura de IA",
+      "Brasil: crédito pressionado, inflação persistente e recuperações que não recuperam",
+      "Keynes revisitado e o debate sobre IA, trabalho e produtividade"
+    ],
+    "titulo": "Corrida bancária algorítmica, open source chinês e Phillips revisitada",
+    "numero": 18
+  },
+  {
+    "data": "2026-09-27",
+    "data_br": "27/09/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-09-27.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-09-27.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Fronteira de modelos e a guerra de preços",
+      "Agentes de IA como nova infraestrutura econômica",
+      "Segurança, governança e o debate sobre pace da IA",
+      "Yields dos Treasuries, R* e a conta fiscal americana",
+      "Macro global e mercados",
+      "Livros da semana"
+    ],
+    "titulo": "Opus 5.5 derruba custo de IA; e R* sob pressão nos Treasuries",
+    "numero": 17
+  },
+  {
+    "data": "2026-09-19",
+    "data_br": "19/09/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-09-19.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-09-19.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Segurança de agentes e a \"lethal trifecta\"",
+      "Corrida da IA, pausa e geopolítica",
+      "Macro global: Copom corta, Fed sobe",
+      "Capex de IA e a conta que não fecha",
+      "Microestrutura de mercado no Brasil",
+      "IA aplicada a finanças e mídia"
+    ],
+    "titulo": "Copom corta, Fed sobe e capex de IA sem fluxo de caixa",
+    "numero": 16
+  },
+  {
+    "data": "2026-09-13",
+    "data_br": "13/09/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-09-13.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-09-13.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Modelos de fronteira e a corrida pela AGI",
+      "Segurança de IA, agentes rebeldes e o alarme existencial",
+      "Trade eleitoral e realocação de risco no Brasil",
+      "Cenário externo: inflação, juros longos e geopolítica",
+      "Corporate: consumo, seguros e reposicionamento setorial",
+      "Livros da semana"
+    ],
+    "titulo": "Trade eleitoral tensiona a curva; e AGI reacende alarme de alinhamento",
+    "numero": 15
+  },
+  {
+    "data": "2026-09-06",
+    "data_br": "06/09/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-09-06.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-09-06.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Onda de novos modelos de fronteira e a pressão de custo vinda da China",
+      "Consolidação da infraestrutura de IA: Nvidia compra Hugging Face",
+      "Coding agents e o novo workflow de engenharia de software",
+      "Governança, privacidade e riscos de perda de controle",
+      "Movimentos corporativos no Brasil: reorganização e coopetição",
+      "Mercados globais: rally doméstico, sinais mistos nos EUA"
+    ],
+    "titulo": "Nvidia compra Hugging Face e pressão chinesa derruba preço dos LLMs",
+    "numero": 14
+  },
+  {
+    "data": "2026-08-30",
+    "data_br": "30/08/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-08-30.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-08-30.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Modelos de fronteira e a corrida por capacidades",
+      "Consolidação corporativa: parcerias, aquisições e verticalização",
+      "Nvidia, capex de IA e sinais de circularidade",
+      "Robótica e IA física ganham corpo",
+      "Governança, segurança e o dilema regulatório",
+      "Macro Brasil e mercados"
+    ],
+    "titulo": "Capex de IA circular pressiona tech; e Regra de Taylor no Copom",
+    "numero": 13
+  },
+  {
+    "data": "2026-08-23",
+    "data_br": "23/08/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-08-23.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-08-23.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Skills e maturidade em AI Engineering",
+      "Corrida de modelos de fronteira e commoditização de tokens",
+      "Agentes autônomos e infraestrutura de código",
+      "Bitcoin, mercados globais e política monetária",
+      "Brasil: crédito, fiscal e crise no varejo",
+      "Governança de conteúdo gerado por IA"
+    ],
+    "titulo": "Capex de IA sustenta ciclo americano; e Casas Bahia pede RJ",
+    "numero": 12
+  },
+  {
+    "data": "2026-08-16",
+    "data_br": "16/08/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-08-16.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-08-16.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Corrida por agentes de codificação e disputa entre laboratórios",
+      "Agentes autônomos, riscos operacionais e \"hack culposo\"",
+      "Simulação sintética de populações e novos usos de IA",
+      "Resultados corporativos do 2T26 no Brasil",
+      "Mercados, Copom e cenário macro",
+      "Livros da semana"
+    ],
+    "titulo": "Agentes de IA baratos pressionam serviços; e Copom em cima do muro",
+    "numero": 11
+  },
+  {
+    "data": "2026-08-09",
+    "data_br": "09/08/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-08-09.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-08-09.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Modelos abertos chineses pressionam a fronteira de IA",
+      "Governança, segurança e o backlash contra conteúdo sintético",
+      "Capex de IA: o balanço entre gasto e retorno",
+      "Bancos brasileiros: turnaround e resiliência com Selic ainda alta",
+      "Livros da semana"
+    ],
+    "titulo": "Modelos abertos chineses pressionam a fronteira de IA",
+    "numero": 10
+  },
+  {
+    "data": "2026-08-02",
+    "data_br": "02/08/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-08-02.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-08-02.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Anthropic recoloca o Opus na frente e reconfigura a corrida dos modelos",
+      "Open-weight vira agenda geopolítica e de cibersegurança",
+      "Capex trilionário em IA e \"deals circulares\" acendem alerta de bolha",
+      "Agentes autônomos, limites de coordenação e segurança operacional",
+      "Brasil: bancos, telcos e tokenização de ativos reais",
+      "Regulação de plataformas e apostas industriais divergentes"
+    ],
+    "titulo": "Opus 5 reabre corrida dos modelos; e capex de IA preocupa BIS",
+    "numero": 9
+  },
+  {
+    "data": "2026-07-26",
+    "data_br": "26/07/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-07-26.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-07-26.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Balanços do 2T26 nas Big Techs: lucro turbinado por investidas, capex em recorde",
+      "Corrida EUA vs. China na IA: modelos abertos chineses avançam",
+      "Infraestrutura, energia e a conta bilionária da IA",
+      "Auto chinês invade o Brasil e reconfigura mobilidade",
+      "Mercado brasileiro: WEG surpreende, Nubank compra banco, FIIs em recorde",
+      "Publishers, direitos autorais e a nova economia da atenção"
+    ],
+    "titulo": "Capex recorde das big techs e avanço de modelos chineses de IA",
+    "numero": 8
+  },
+  {
+    "data": "2026-07-18",
+    "data_br": "18/07/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-07-18.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-07-18.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Hardware e ambições de plataforma da OpenAI",
+      "Modelos, agentes e a nova arquitetura de IA conversacional",
+      "Balanços de Wall Street: bancos e gestoras em recorde",
+      "Dívida soberana em yuan e reposicionamento cambial",
+      "Robôs humanoides, automação e o custo do trabalho",
+      "Capex bilionário em IA e o novo mapa do fluxo de caixa"
+    ],
+    "titulo": "Panda bonds em yuan, capex de IA e VAR para a curva de juros",
+    "numero": 7
+  },
+  {
+    "data": "2026-07-12",
+    "data_br": "12/07/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-07-12.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-07-12.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Reordenação estratégica das big techs em IA",
+      "Governo, segurança e o novo perímetro regulatório da IA",
+      "Semicondutores e o novo eixo Ásia–EUA",
+      "Energia e o custo real da IA",
+      "Mercados brasileiros: dívida pública e crédito privado",
+      "Capital e M&A em ciclo de aceleração"
+    ],
+    "titulo": "Energia vira restrição binding da IA; e NTN-Bs encalhadas no Tesouro",
+    "numero": 6
+  },
+  {
+    "data": "2026-07-05",
+    "data_br": "05/07/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-07-05.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-07-05.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Governo, IA e a nova era do controle estatal sobre modelos de fronteira",
+      "Capex de IA, infraestrutura e a rachadura no monopólio da Nvidia/ASML",
+      "Datacenters, energia e a nova geografia do investimento em IA",
+      "Empresas verticalizando: LLMs proprietários e a nova estratégia SaaS",
+      "Mercados no primeiro semestre: bolsa americana forte, Brasil sem tração"
+    ],
+    "titulo": "Gatekeeping estatal sobre IA de fronteira e capex rachando a Nvidia",
+    "numero": 5
+  },
+  {
+    "data": "2026-06-28",
+    "data_br": "28/06/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-06-28.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-06-28.mp3",
+    "duracao_min": 9,
+    "temas": [
+      "Soberania de chips e fim da dependência da Nvidia",
+      "Agentes corporativos e a nova UX do trabalho",
+      "Mercados de previsão e financeirização do entretenimento",
+      "Capital, IPOs e o boom de financiamento da infraestrutura de IA",
+      "Macro Brasil: juros reais campeões e fraudes contábeis",
+      "Geopolítica da IA: roubo de modelos e talentos"
+    ],
+    "titulo": "Soberania de chips e fim da dependência da Nvidia",
+    "numero": 4
+  },
+  {
+    "data": "2026-06-21",
+    "data_br": "21/06/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-06-21.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-06-22.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Geopolítica da IA e controle de exportações",
+      "IPO da SpaceX, MANGOS e nova narrativa de mercado",
+      "Economia dos tokens: gastos explodem, ROI é cobrado",
+      "Cenário macro brasileiro e ajustes do mercado",
+      "Movimento de talentos, M&A e concentração no setor de IA"
+    ],
+    "titulo": "Controles de exportação de IA, Copom e MANGOS reprecificam risco",
+    "numero": 3
+  },
+  {
+    "data": "2026-06-14",
+    "data_br": "14/06/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-06-14.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-06-14.mp3",
+    "duracao_min": 11,
+    "temas": [
+      "Anthropic, Mythos/Fable e a tese da auto-melhoria da IA",
+      "O ciclo dos mega-IPOs de IA e infraestrutura",
+      "Microsoft, Meta, Apple e Google reposicionam o stack de IA",
+      "Risco regulatório e o \"momento tabaco\" da IA",
+      "Brasil: juros, fluxo estrangeiro e ajustes corporativos",
+      "Energia, hardware e o gargalo físico da IA"
+    ],
+    "titulo": "Auto-melhoria da IA avança enquanto BofA eleva Selic a 14,25%",
+    "numero": 2
+  },
+  {
+    "data": "2026-06-06",
+    "data_br": "06/06/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-06-06.pdf",
+    "podcast": null,
+    "duracao_min": null,
+    "temas": [
+      "Corrida bilionária por capital e o IPO da Anthropic",
+      "Tamanho real da \"economia de IA\" e mismeasurement",
+      "Modelos de fronteira: Opus 4.8, Qwen3.7-Max e a régua chinesa",
+      "Infraestrutura física: chips, PCs reinventados e o pivô da Nvidia",
+      "Brasil: macro, capital de risco e novo regime de IPO",
+      "Aplicação de IA em ciência, biodefesa e saúde"
+    ],
+    "titulo": "Capex de IA, Anthropic rumo ao trilhão e PIB invisível de IA nos EUA",
+    "numero": 1
+  }
+]
