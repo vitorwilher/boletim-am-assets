@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Síntese das Newsletters: última edição</title>
+<!-- Endereço fixo do e-mail do Kit: redireciona para o pdf da edição mais recente (sintese/ultima.json).
+     Sem JavaScript ou com falha na leitura, mostra o link da página com as últimas edições. -->
+<script>
+fetch("../ultima.json?t="+Date.now()).then(function(r){return r.json()}).then(function(u){
+  var alvo = u["pdf"]; if (alvo) location.replace(alvo); else throw 0;
+}).catch(function(){document.getElementById("f").style.display="block"});
+</script>
+<style>body{font-family:system-ui,sans-serif;color:#0d1b3e;max-width:560px;margin:60px auto;padding:0 20px;line-height:1.6}#f{display:none}a{color:#0096d6;font-weight:700}</style>
+</head><body>
+<p>Abrindo a edição mais recente da Síntese das Newsletters…</p>
+<p id="f">Não abriu? Veja as últimas edições em
+<a href="https://analisemacro.com.br/conteudo/sintese-das-newsletters-obrigado/">analisemacro.com.br</a>.</p>
+<noscript><p><a href="https://analisemacro.com.br/conteudo/sintese-das-newsletters-obrigado/">Ver as últimas edições</a></p></noscript>
+</body></html>
