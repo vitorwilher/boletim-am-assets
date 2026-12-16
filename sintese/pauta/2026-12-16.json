@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-16",
+  "edicao": "diaria-2026-12-16",
+  "gerado_em": "2026-12-16T10:20:34+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-16.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-16.mp3",
+  "fatos": [
+    {
+      "fato": "Ibovespa caiu pela nona vez em dez pregões e fechou a 163.550 pontos, com dólar a R$ 5,77 e Focus projetando inflação de 5,20% em 2026",
+      "numero": "163.550 pontos; R$ 5,77; 5,20%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-16",
+      "categoria": "MAC",
+      "gancho": "O que acontece quando câmbio, bolsa e expectativa de inflação andam para o mesmo lado errado",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Painel com três indicadores lado a lado: Ibovespa, dólar e Focus 2026, destacando a sequência de nove quedas em dez pregões"
+      }
+    },
+    {
+      "fato": "Oracle reportou receita de US$ 22,1 bi (+38% a/a) e nuvem IaaS de US$ 10 bi (+146% a/a), mas queimou US$ 24,4 bi de caixa, com dívida de longo prazo em US$ 124,9 bi e despesa de juros subindo 45%",
+      "numero": "receita US$ 22,1 bi (+38%); IaaS +146%; FCF −US$ 24,4 bi; dívida US$ 124,9 bi; juros +45%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-16",
+      "categoria": "MER",
+      "gancho": "Crescer 146% na nuvem e queimar 24 bilhões de dólares em caixa no mesmo trimestre é sustentável por quanto tempo",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Contraste em slides entre a linha de receita acelerando e a linha de caixa afundando, fechando com o rebaixamento para BBB−"
+      }
+    },
+    {
+      "fato": "Liberty Street (Fed NY) estima curva ascendente de equity risk premium por maturidade, chegando a cerca de 8,3% em 15 anos, com diferencial 15y−5y de aproximadamente 7,5 pontos percentuais",
+      "numero": "8,3% em 15 anos; 15y−5y de 7,5 p.p.",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-15",
+      "categoria": "ECO",
+      "gancho": "Se o prêmio de risco de ações sobe com o prazo, o que isso diz sobre alocação de longo prazo no Brasil",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Curva de equity premium por maturidade, destacando o ponto de 8,3% em 15 anos e a inclinação de 7,5 p.p."
+      }
+    },
+    {
+      "fato": "Nowcast do FCI-G do Fed Board feito por Gianluca Benigno passou de −1,12 em maio para cerca de −0,24 em dezembro, indicando que o empurrão das condições financeiras ao PIB praticamente sumiu antes do FOMC",
+      "numero": "−1,12 em maio para −0,24 em dezembro",
+      "fonte": "Substack Notes",
+      "data": "2026-12-15",
+      "categoria": "ECO",
+      "gancho": "O vento de cauda das condições financeiras que sustentava o PIB americano evaporou bem na véspera do FOMC",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Série temporal do FCI-G de maio a dezembro mostrando a convergência de −1,12 para −0,24"
+      }
+    },
+    {
+      "fato": "Lowe's usa câmeras em 500 lojas para detectar clientes perdidos, Assaí roda fiscal remoto em 313 lojas e Muffato abriu em Curitiba loja sem caixa com 587 câmeras e R$ 10 mi investidos",
+      "numero": "500 lojas; 313 lojas; 587 câmeras; R$ 10 mi",
+      "fonte": "AiDrops",
+      "data": "2026-12-16",
+      "categoria": "DAD",
+      "gancho": "A próxima fronteira de dados operacionais do varejo são as câmeras que já estavam penduradas no teto",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Três casos em sequência — Lowe's, Assaí e Muffato — com os números de lojas, câmeras e investimento em cada slide"
+      }
+    }
+  ],
+  "descartados": 3
+}

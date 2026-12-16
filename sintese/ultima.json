@@ -1,17 +1,17 @@
 {
-  "data": "2026-12-15",
-  "data_br": "15/12/2026",
+  "data": "2026-12-16",
+  "data_br": "16/12/2026",
   "tipo": "diaria",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-15.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-15.mp3",
-  "duracao_min": 6,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-16.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-16.mp3",
+  "duracao_min": 7,
   "temas": [
-    "Brasil atrás da média mundial",
-    "Política monetária no Chile e divergência modelo-mercado",
-    "Difusão da IA: dados da Anthropic",
-    "Produtividade em setores expostos à IA",
-    "Seguro de enchente e seleção adversa",
-    "História da visualização"
+    "Brasil: fiscal pressiona, câmbio e inflação escalam",
+    "Mundo: BCE sobe, Japão eufórico, dívida global em alerta",
+    "Oracle entrega receita e queima US$ 24 bi de caixa",
+    "Anthropic entra no Nasdaq 100 e Petrobras perde preço-alvo",
+    "GPT 6.3 Astra e corrida de agentes nos dispositivos",
+    "Governança e segurança da IA sobem de tom"
   ],
-  "atualizado_em": "2026-12-15T10:17:36+00:00"
+  "atualizado_em": "2026-12-16T10:20:34+00:00"
 }
