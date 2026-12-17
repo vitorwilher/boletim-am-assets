@@ -1,5 +1,22 @@
 [
   {
+    "data": "2026-12-17",
+    "data_br": "17/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-17.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-17.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Bank of England entre dados e preço de mercado",
+      "EUA e Europa: atividade resiliente, inflação persistente",
+      "Brasil: pobreza, regulação de IA",
+      "Pessimismo trabalhista com IA",
+      "IA, sinalização e fraude acadêmica",
+      "Fluxos de trabalho com IA no desenvolvimento"
+    ],
+    "titulo": "BoE entre dados fracos e curva; e pessimismo de IA no colarinho branco"
+  },
+  {
     "data": "2026-12-16",
     "data_br": "16/12/2026",
     "tipo": "diaria",

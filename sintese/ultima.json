@@ -1,17 +1,18 @@
 {
-  "data": "2026-12-16",
-  "data_br": "16/12/2026",
+  "data": "2026-12-17",
+  "data_br": "17/12/2026",
   "tipo": "diaria",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-16.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-16.mp3",
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-17.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-17.mp3",
   "duracao_min": 7,
   "temas": [
-    "Brasil: fiscal pressiona, câmbio e inflação escalam",
-    "Mundo: BCE sobe, Japão eufórico, dívida global em alerta",
-    "Oracle entrega receita e queima US$ 24 bi de caixa",
-    "Anthropic entra no Nasdaq 100 e Petrobras perde preço-alvo",
-    "GPT 6.3 Astra e corrida de agentes nos dispositivos",
-    "Governança e segurança da IA sobem de tom"
+    "Bank of England entre dados e preço de mercado",
+    "EUA e Europa: atividade resiliente, inflação persistente",
+    "Brasil: pobreza, regulação de IA",
+    "Pessimismo trabalhista com IA",
+    "IA, sinalização e fraude acadêmica",
+    "Fluxos de trabalho com IA no desenvolvimento"
   ],
-  "atualizado_em": "2026-12-16T10:20:34+00:00"
+  "titulo": "BoE entre dados fracos e curva; e pessimismo de IA no colarinho branco",
+  "atualizado_em": "2026-12-17T10:15:04+00:00"
 }
