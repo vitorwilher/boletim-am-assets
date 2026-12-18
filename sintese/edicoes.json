@@ -1,5 +1,22 @@
 [
   {
+    "data": "2026-12-18",
+    "data_br": "18/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-18.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-18.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Dólar, Treasuries e o circuito dos chips",
+      "Brasil, Fed e commodities",
+      "Bancos americanos em bear market",
+      "Renda fixa longa e luxo em queda",
+      "Consolidação em coding e capex bilionário",
+      "Agentes mudam o jogo corporativo"
+    ],
+    "titulo": "Privilégio exorbitante via chips; e bear market nos bancos dos EUA"
+  },
+  {
     "data": "2026-12-17",
     "data_br": "17/12/2026",
     "tipo": "diaria",

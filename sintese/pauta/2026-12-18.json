@@ -1,0 +1,107 @@
+{
+  "data": "2026-12-18",
+  "edicao": "diaria-2026-12-18",
+  "gerado_em": "2026-12-18T10:15:54+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-18.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-18.mp3",
+  "fatos": [
+    {
+      "fato": "Coreia do Sul acumulou superávit comercial de US$ 391 bilhões em dez meses, três vezes o total de 2025, com mais da metade vindo de chips para o buildout de IA nos EUA",
+      "numero": "US$ 391 bi",
+      "fonte": "The Central Banks' Watcher",
+      "data": "2026-12-18",
+      "categoria": "MAC",
+      "gancho": "A nova reciclagem de petrodólares não passa por banco nenhum: passa por chip coreano e ação americana",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passos comparando petrodólares dos anos 1970 com o circuito dólar-Treasuries-chips de hoje, fechando no número do superávit coreano"
+      }
+    },
+    {
+      "fato": "Mercado precifica 80% de chance de alta de juros do Fed em janeiro após sinalização de Williams (Fed de NY), enquanto ata do Copom afasta cortes da Selic no curto prazo e dólar fecha em R$ 5,78",
+      "numero": "80%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-18",
+      "categoria": "MAC",
+      "gancho": "Enquanto o Copom vê economia perdendo força, o Fed caminha para apertar de novo e o câmbio brasileiro sente",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico da probabilidade implícita de alta do Fed em janeiro, com destaque para os 80%"
+      }
+    },
+    {
+      "fato": "Exportações agrícolas brasileiras somaram US$ 15,4 bilhões em novembro, recorde para o mês, com alta de 16,3%",
+      "numero": "US$ 15,4 bi",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-18",
+      "categoria": "MAC",
+      "gancho": "O agro brasileiro bate recorde de novembro mesmo com China comprando menos luxo global",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Barras mensais das exportações agrícolas brasileiras em novembro ao longo dos últimos anos, destacando 2026"
+      }
+    },
+    {
+      "fato": "Os 10 maiores bancos americanos caíram mais de 20% das máximas, com Capital One -36,6%, Goldman -31,2% e JPMorgan -20,3%",
+      "numero": "-36,6% / -31,2% / -20,3%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-18",
+      "categoria": "MER",
+      "gancho": "Por que os maiores bancos americanos entraram em bear market enquanto o S&P 500 sobe",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Ranking de queda dos 10 maiores bancos dos EUA desde as máximas, com Capital One, Goldman e JPMorgan em destaque"
+      }
+    },
+    {
+      "fato": "NTN-B 2050 teve volatilidade anualizada de 40,89% em 12 meses, contra 25,75% do Ibovespa; Tesouro IPCA+ 2050 rendeu 5,58% no ano contra 14,13% do Tesouro Selic 2027",
+      "numero": "40,89% vs 25,75%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-18",
+      "categoria": "MER",
+      "gancho": "A renda fixa longa brasileira oscila mais que a bolsa e rende menos que o pós-fixado",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Comparativo de volatilidade e retorno entre NTN-B 2050, Ibovespa e Tesouro Selic 2027 em passos"
+      }
+    },
+    {
+      "fato": "Produtos agênticos da OpenAI (Codex e ChatGPT Work) saltaram de 3% para 76% dos tokens corporativos em um ano; empresas no topo consomem 8,1x mais tokens por funcionário que a mediana",
+      "numero": "3% → 76%",
+      "fonte": "AiDrops",
+      "data": "2026-12-18",
+      "categoria": "IA",
+      "gancho": "Em doze meses, o uso corporativo de IA deixou de ser chat e virou agente que executa",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de área mostrando a transição de chat para produtos agênticos nos tokens corporativos da OpenAI"
+      }
+    },
+    {
+      "fato": "Gemini Titanium, modelo de cibersegurança do Google, encontrou 140 vulnerabilidades no Chrome e 100 zero-days em 48 horas",
+      "numero": "140 vulnerabilidades e 100 zero-days em 48h",
+      "fonte": "AiDrops",
+      "data": "2026-12-18",
+      "categoria": "IA",
+      "gancho": "Quando a mesma IA que acha zero-day em 48 horas pode achar brecha no seu banco, o medo deixa de ser abstrato",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa contrastando o tempo humano médio para achar vulnerabilidades com as 48 horas do Gemini Titanium"
+      }
+    },
+    {
+      "fato": "Skydive da OpenAI opera o computador a 300 cliques por minuto com reação de 179 ms, contra 13 cliques por minuto e 4,5 segundos do Codex",
+      "numero": "300 cliques/min a 179 ms",
+      "fonte": "AiDrops",
+      "data": "2026-12-18",
+      "categoria": "DAD",
+      "gancho": "A integração entre sistemas pode deixar de precisar de API e virar clique de máquina em tela humana",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Comparação visual lado a lado da velocidade de Skydive vs Codex operando uma interface"
+      }
+    }
+  ],
+  "descartados": 0
+}

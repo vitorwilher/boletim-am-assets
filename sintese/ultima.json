@@ -1,18 +1,18 @@
 {
-  "data": "2026-12-17",
-  "data_br": "17/12/2026",
+  "data": "2026-12-18",
+  "data_br": "18/12/2026",
   "tipo": "diaria",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-17.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-17.mp3",
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-18.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-18.mp3",
   "duracao_min": 7,
   "temas": [
-    "Bank of England entre dados e preço de mercado",
-    "EUA e Europa: atividade resiliente, inflação persistente",
-    "Brasil: pobreza, regulação de IA",
-    "Pessimismo trabalhista com IA",
-    "IA, sinalização e fraude acadêmica",
-    "Fluxos de trabalho com IA no desenvolvimento"
+    "Dólar, Treasuries e o circuito dos chips",
+    "Brasil, Fed e commodities",
+    "Bancos americanos em bear market",
+    "Renda fixa longa e luxo em queda",
+    "Consolidação em coding e capex bilionário",
+    "Agentes mudam o jogo corporativo"
   ],
-  "titulo": "BoE entre dados fracos e curva; e pessimismo de IA no colarinho branco",
-  "atualizado_em": "2026-12-17T10:15:04+00:00"
+  "titulo": "Privilégio exorbitante via chips; e bear market nos bancos dos EUA",
+  "atualizado_em": "2026-12-18T10:15:56+00:00"
 }
