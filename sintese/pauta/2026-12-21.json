@@ -1,0 +1,107 @@
+{
+  "data": "2026-12-21",
+  "edicao": "diaria-2026-12-21",
+  "gerado_em": "2026-12-21T10:16:20+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-21.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-21.mp3",
+  "fatos": [
+    {
+      "fato": "Japão teve CPI de 2,5% em novembro e BoJ elevou a taxa para 1,50% por 7 a 2, enquanto o Reino Unido manteve o Bank Rate em 4% com CPI em 3,6%",
+      "numero": "1,50% / 4%",
+      "fonte": "The Inflation Outlook",
+      "data": "2026-12-20",
+      "categoria": "MAC",
+      "gancho": "Dois bancos centrais, duas direções: BoJ sobe para 1,50% enquanto BoE segura em 4% com inflação ainda em 3,6%",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico comparando trajetória de juros e CPI de Japão e Reino Unido ao longo de 2026"
+      }
+    },
+    {
+      "fato": "Yield médio de 10 anos do G7 subiu mais de 1 ponto percentual entre fevereiro e setembro, e FMI projeta dívida global acima de 100% do PIB até 2030",
+      "numero": "100% do PIB",
+      "fonte": "Felipe Camargo",
+      "data": "2026-12-18",
+      "categoria": "MAC",
+      "gancho": "Nunca se pagou tanto para financiar dívida pública desde o início do século, e o pior ainda vem pela frente",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo mostrando yield G7, déficit primário global de 3,3% versus 2,6% necessário e projeção de dívida"
+      }
+    },
+    {
+      "fato": "Nos EUA, gasto com juros vai de 2,8% para 5,7% do PIB em 2031, equivalente ao gasto com Previdência",
+      "numero": "5,7% do PIB",
+      "fonte": "Felipe Camargo",
+      "data": "2026-12-18",
+      "categoria": "MAC",
+      "gancho": "Em 2031, os EUA vão gastar com juros o mesmo que gastam hoje com toda a Previdência Social",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras comparando juros como % do PIB em 2026 e 2031 ao lado da Previdência"
+      }
+    },
+    {
+      "fato": "As 11 principais empresas de IA e seus landlords de data center acumulam US$ 5,2 trilhões em dívida, leases e contratos de compute, boa parte fora de balanço",
+      "numero": "US$ 5,2 trilhões",
+      "fonte": "Markus Academy",
+      "data": "2026-12-18",
+      "categoria": "MER",
+      "gancho": "Existe um balanço de US$ 5,2 trilhões escondido por trás da euforia da IA, e ele não está nos relatórios das empresas",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Infográfico decompondo os US$ 5,2 tri entre labs, hyperscalers e neoclouds, com destaque para compromissos fora de balanço"
+      }
+    },
+    {
+      "fato": "Desde 1º de outubro, ações de IA perderam US$ 6 trilhões (-21%), com Nvidia caindo 45% e neoclouds entre 53% e 68%",
+      "numero": "-21% / US$ 6 trilhões",
+      "fonte": "Markus Academy",
+      "data": "2026-12-18",
+      "categoria": "MER",
+      "gancho": "Seis trilhões de dólares evaporaram do setor de IA em menos de três meses, e o modelo sugere que ainda há 32% de sobreinvestimento",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa visual com queda das ações de IA desde outubro, contrastando Nvidia e neoclouds com o nível de sobreinvestimento estimado"
+      }
+    },
+    {
+      "fato": "METR mostra que modelos top completam tarefas de programação de ~40 horas humanas com 50% de sucesso, dobrando a cada 3,6 meses",
+      "numero": "3,6 meses",
+      "fonte": "Understanding AI",
+      "data": "2026-12-18",
+      "categoria": "IA",
+      "gancho": "A fronteira da IA está dobrando o tamanho das tarefas que executa a cada 3,6 meses, mas o benchmark só exige 50% de acerto",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Curva de duração de tarefas ao longo do tempo, com caveat metodológico ao final"
+      }
+    },
+    {
+      "fato": "Google estudou 60 milhões de conversas em 151 países e constatou que IA aparece em 78% das ocupações, mas executa metade das tarefas em só 11% delas",
+      "numero": "78% / 11%",
+      "fonte": "Causal Inference",
+      "data": "2026-12-18",
+      "categoria": "DAD",
+      "gancho": "A IA já entrou em quase toda ocupação, mas ainda faz pouco em cada uma — o retrato broad but shallow do trabalho em 2026",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de dois eixos mostrando penetração versus profundidade da IA no trabalho"
+      }
+    },
+    {
+      "fato": "Blacklight analisou mais de 1 milhão de artigos e achou 500 com medidas idênticas a saídas de geradores aleatórios do NumPy e MATLAB, incluindo 20 na Nature e 168 na Nature Communications",
+      "numero": "500 artigos",
+      "fonte": "Data Hackers",
+      "data": "2026-12-21",
+      "categoria": "EST",
+      "gancho": "Quinhentos artigos científicos apresentam como reais números que saem direto do gerador aleatório do NumPy, e nenhum foi retratado",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa mostrando como uma linha de Python reproduz o VO2 de 15 atletas publicado como medida real"
+      }
+    }
+  ],
+  "descartados": 0
+}
