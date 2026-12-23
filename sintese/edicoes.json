@@ -1,5 +1,22 @@
 [
   {
+    "data": "2026-12-23",
+    "data_br": "23/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-23.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-23.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Fed na contramão e risco fiscal brasileiro",
+      "Política monetária global",
+      "Wrapped 2026: Ibovespa de montanha-russa, Wall Street no verde",
+      "Dealers de Treasuries e a eSLR",
+      "Do contexto à experiência acumulada",
+      "Geopolítica, ciência e robótica"
+    ],
+    "titulo": "Fed sobe juros e multiplicador fiscal brasileiro não fecha a conta"
+  },
+  {
     "data": "2026-12-22",
     "data_br": "22/12/2026",
     "tipo": "diaria",

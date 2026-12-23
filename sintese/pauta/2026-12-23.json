@@ -1,0 +1,107 @@
+{
+  "data": "2026-12-23",
+  "edicao": "diaria-2026-12-23",
+  "gerado_em": "2026-12-23T10:16:06+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-23.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-23.mp3",
+  "fatos": [
+    {
+      "fato": "Fed sob Kevin Warsh elevou juros em setembro e dezembro para a faixa de 4,00%–4,25%, com Treasury de 10 anos atingindo 5,34% em outubro e sinalização de mais duas altas em 2027",
+      "numero": "4,00%–4,25%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-22",
+      "categoria": "MAC",
+      "gancho": "O Fed virou a chave e ninguém no mercado emergente quer olhar para o gráfico do Treasury de 10 anos",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico da trajetória da Fed funds rate em 2026 destacando as duas altas sob Warsh e a marca de 5,34% no Treasury de 10 anos"
+      }
+    },
+    {
+      "fato": "Pacote fiscal brasileiro de dezembro prometeu R$ 78,4 bilhões em ajustes, mas consenso vê Selic travada em 13,75% até meados de 2027 com inflação acima do teto e PIB abaixo de 1%",
+      "numero": "R$ 78,4 bilhões",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-22",
+      "categoria": "MAC",
+      "gancho": "Por que R$ 78,4 bilhões em ajuste fiscal não moveram a curva de juros brasileira",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo desmontando o pacote fiscal de dezembro e mostrando por que o mercado manteve projeção de Selic em 13,75%"
+      }
+    },
+    {
+      "fato": "Ibovespa caminha para fechar 2026 em alta de 3,89% contra 13,58% do CDI, após bater recorde de 209.067 pontos em outubro e perder R$ 663 bilhões no circuit breaker de 26/10",
+      "numero": "3,89% vs 13,58%",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-22",
+      "categoria": "MER",
+      "gancho": "Bolsa recordista, circuit breaker bilionário e no fim o CDI ganhou de goleada em 2026",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Linha do tempo narrada do Ibovespa em 2026: recorde em outubro, circuit breaker pós-eleição e fechamento perdendo para o CDI"
+      }
+    },
+    {
+      "fato": "Estrangeiros entraram com R$ 69 bilhões na Bolsa em 2026, mas terminam o ano com saldo líquido de apenas R$ 9,4 bilhões; institucionais retiraram R$ 40,2 bilhões e pessoas físicas aportaram R$ 23,5 bilhões",
+      "numero": "R$ 9,4 bilhões de saldo líquido estrangeiro",
+      "fonte": "MoneyDrops",
+      "data": "2026-12-22",
+      "categoria": "MER",
+      "gancho": "O estrangeiro entrou com R$ 69 bilhões e saiu com quase nada: o que o fluxo de 2026 revela sobre a B3",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras comparando fluxo bruto e líquido por tipo de investidor (estrangeiro, institucional, PF) em 2026"
+      }
+    },
+    {
+      "fato": "Após a flexibilização da eSLR em janeiro de 2026, posições em Treasuries dos dealers de GSIBs americanos subiram de US$ 600 bi para mais de US$ 700 bi até abril, concentradas nas firmas com menor colchão regulatório",
+      "numero": "de US$ 600 bi para mais de US$ 700 bi",
+      "fonte": "FEDS Notes",
+      "data": "2026-12-22",
+      "categoria": "MER",
+      "gancho": "Mudar uma regra prudencial moveu US$ 100 bilhões em Treasuries nos balanços dos maiores bancos americanos",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Explicação em passos do que é a eSLR, o que mudou em janeiro de 2026 e como isso elevou as posições dos dealers em Treasuries"
+      }
+    },
+    {
+      "fato": "Estudo próprio da Anthropic aponta que robôs poderiam executar 74% das tarefas físicas em ambiente controlado, mas apenas 0,3% do trabalho humano seria mais barato se automatizado hoje",
+      "numero": "74% vs 0,3%",
+      "fonte": "AiDrops",
+      "data": "2026-12-22",
+      "categoria": "IA",
+      "gancho": "Robôs já conseguem fazer 74% das tarefas físicas, mas automatizar vale a pena em só 0,3% do trabalho humano",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Comparativo visual entre capacidade técnica (74%) e viabilidade econômica (0,3%) de automação física"
+      }
+    },
+    {
+      "fato": "Em meados de 2026, mais de 24% dos papers do NBER já traziam marcas claras de escrita por IA e quase metade dos papers de economia no arXiv, com o salto concentrado em periódicos de campo e não nos top 5",
+      "numero": "mais de 24% dos papers do NBER",
+      "fonte": "Scott's Mixtape",
+      "data": "2026-12-22",
+      "categoria": "ECO",
+      "gancho": "Um em cada quatro papers do NBER já tem digital de IA: a pesquisa em economia mudou de regime em 2026",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa sobre como Claude Code transformou inputs fixos da pesquisa em variáveis e elevou a elasticidade de oferta de manuscritos"
+      }
+    },
+    {
+      "fato": "OpenAI publicou 722 trabalhos preliminares sobre 372 problemas matemáticos e uma demonstração da hipótese de Riemann pela Anthropic ocupou 17 milhões de linhas de código em 2026",
+      "numero": "17 milhões de linhas de código",
+      "fonte": "AiDrops",
+      "data": "2026-12-22",
+      "categoria": "DAD",
+      "gancho": "Uma demonstração matemática com 17 milhões de linhas de código: ciência ainda é legível por humanos",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Panorama em passos do avanço da IA em matemática em 2026: 722 trabalhos da OpenAI, 372 problemas e os 17 milhões de linhas da Anthropic sobre Riemann"
+      }
+    }
+  ],
+  "descartados": 0
+}
