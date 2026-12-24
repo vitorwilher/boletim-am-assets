@@ -1,0 +1,83 @@
+{
+  "data": "2026-12-24",
+  "edicao": "diaria-2026-12-24",
+  "gerado_em": "2026-12-24T10:15:07+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-24.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-24.mp3",
+  "fatos": [
+    {
+      "fato": "Importadores e consumidores americanos arcaram com 94% do custo das tarifas de 2025 entre janeiro e agosto, caindo para 86% em novembro",
+      "numero": "94% / 86%",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-24",
+      "categoria": "MAC",
+      "gancho": "Quem realmente pagou a conta das tarifas de Trump em 2025",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras comparando a parcela paga por importadores/consumidores (94% em jan-ago vs 86% em nov) e a parcela repassada por exportadores estrangeiros"
+      }
+    },
+    {
+      "fato": "Tarifas adicionaram 2,9 pontos percentuais à inflação de bens nos EUA até fevereiro de 2026; sem elas, preços de bens teriam caído",
+      "numero": "2,9 p.p.",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-24",
+      "categoria": "MAC",
+      "gancho": "O choque tarifário some da inflação corrente, mas o nível de preços não volta",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo explicando a diferença entre efeito sobre inflação (temporário) e sobre nível de preços (permanente) usando os 2,9 p.p."
+      }
+    },
+    {
+      "fato": "China caiu para menos de 10% das importações dos EUA, contra 25% em 2017, com México e Vietnã ganhando espaço",
+      "numero": "menos de 10% vs 25% em 2017",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-24",
+      "categoria": "MAC",
+      "gancho": "O mapa do comércio dos EUA mudou de endereço em menos de uma década",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Mapa ou gráfico de área mostrando a queda da participação chinesa de 25% para menos de 10% nas importações americanas"
+      }
+    },
+    {
+      "fato": "Trabalhadores recebem hoje cerca de 54% da renda nacional nos EUA, o menor nível desde o pós-guerra",
+      "numero": "54%",
+      "fonte": "Liberty Street Economics",
+      "data": "2026-12-24",
+      "categoria": "MAC",
+      "gancho": "A fatia do trabalho na renda americana está em mínima histórica desde o pós-guerra",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de linha longa mostrando a participação do trabalho na renda nacional dos EUA desde 1945 até 54% hoje"
+      }
+    },
+    {
+      "fato": "Famílias no topo 10% de riqueza acionária não aumentaram gastos após alta de 57% do S&P 500 entre 2021 e 2024",
+      "numero": "57% / topo 10%",
+      "fonte": "FEDS Notes",
+      "data": "2026-12-24",
+      "categoria": "MER",
+      "gancho": "O rali de 57% do S&P 500 virou colchão, não combustível, para o consumo",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Contraste narrativo entre a alta de 57% do S&P e a estabilidade do gasto do topo 10% em riqueza acionária, desmontando a tese do efeito riqueza"
+      }
+    },
+    {
+      "fato": "Parcela de famílias dizendo que o gasto superou a renda subiu de 19% para 29% na metade inferior da riqueza acionária entre 2019 e 2025",
+      "numero": "19% para 29%",
+      "fonte": "FEDS Notes",
+      "data": "2026-12-24",
+      "categoria": "MER",
+      "gancho": "A pressão do consumo americano não está no topo, está na base",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras pareadas comparando 19% em 2019 vs 29% em 2025 de famílias com gasto acima da renda na metade inferior"
+      }
+    }
+  ],
+  "descartados": 2
+}

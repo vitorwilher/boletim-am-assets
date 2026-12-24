@@ -1,5 +1,20 @@
 [
   {
+    "data": "2026-12-24",
+    "data_br": "24/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-24.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-24.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Tarifas e a conta da guerra comercial dos EUA",
+      "Economia em K e participação do trabalho",
+      "Riqueza em ações: colchão, não combustível",
+      "LLMs como colaboradores e a resistência à ferramenta"
+    ],
+    "titulo": "Tarifas somam 2,9 p.p. a bens nos EUA; e riqueza em ações vira colchão"
+  },
+  {
     "data": "2026-12-23",
     "data_br": "23/12/2026",
     "tipo": "diaria",
