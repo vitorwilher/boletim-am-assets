@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-25",
+  "edicao": "diaria-2026-12-25",
+  "gerado_em": "2026-12-25T10:14:39+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-25.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-25.mp3",
+  "fatos": [
+    {
+      "fato": "Base do OpenAlex com 1,8 milhão de papers mostra que o share de citações a papers de elite subiu desde a chegada da IA agêntica, concentrado em macrofinance e econometria",
+      "numero": "1,8 milhão de papers",
+      "fonte": "Markus' Academy",
+      "data": "2026-12-25",
+      "categoria": "IA",
+      "gancho": "A IA está estreitando a fronteira da pesquisa em macrofinance antes mesmo de o mercado perceber",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo mostrando como a base OpenAlex foi usada, a quebra por área e o efeito concentração em papers canônicos"
+      }
+    },
+    {
+      "fato": "WebsiteBench, benchmark que testa se agentes conseguem reconstruir sites via navegação, acumulou 199 upvotes no HuggingFace Daily Papers",
+      "numero": "199 upvotes",
+      "fonte": "HuggingFace Daily Papers",
+      "data": "2026-12-25",
+      "categoria": "IA",
+      "gancho": "O foco dos agentes de IA deixou de ser conversar e passou a ser executar tarefas inteiras de trabalho",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Card com o nome dos quatro benchmarks (WebsiteBench, Agent-Venus, See2Work, WorldRUA) e o destaque de 199 upvotes"
+      }
+    },
+    {
+      "fato": "Paper de Brunnermeier publicado pelo NBER discute como IA generativa e agentes redesenham intermediação, preços de ativos e o canal financeiro da política monetária",
+      "numero": "NBER w36164",
+      "fonte": "NBER",
+      "data": "2026-12-01",
+      "categoria": "MER",
+      "gancho": "E se o próximo choque de liquidez global tiver dinâmica totalmente diferente de 2020 e 2023",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa contrastando estresse de renda fixa de 2020, 2023 e um cenário 2027 com intermediação mediada por agentes de IA"
+      }
+    },
+    {
+      "fato": "Paper NBER de Jansen, Li e Schmid decompõe a resiliência do mercado de Treasuries e mostra dependência crescente de dealers e hedge funds alavancados",
+      "numero": "NBER w36161",
+      "fonte": "NBER",
+      "data": "2026-12-01",
+      "categoria": "MER",
+      "gancho": "A âncora global de juros está cada vez mais nas mãos de hedge funds alavancados",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Quem fornece liquidez no Treasury hoje, por tipo de agente, e como choques se propagam"
+      }
+    },
+    {
+      "fato": "Paper no arXiv propõe Approximate Bayesian Computation sequencial com redes neurais para estimar DSGEs não-lineares, útil em cenários de ZLB e choques grandes",
+      "numero": "arXiv 2612.40644",
+      "fonte": "arXiv econ.EM",
+      "data": "2026-12-25",
+      "categoria": "ECO",
+      "gancho": "Por que o filtro de Kalman não dá mais conta de calibrar macro moderna",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Comparativo em etapas entre Kalman e ABC sequencial com redes neurais em DSGEs não-lineares"
+      }
+    }
+  ],
+  "descartados": 1
+}

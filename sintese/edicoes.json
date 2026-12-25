@@ -1,5 +1,18 @@
 [
   {
+    "data": "2026-12-25",
+    "data_br": "25/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-25.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-25.mp3",
+    "duracao_min": 6,
+    "temas": [
+      "Resiliência do Treasury e estrutura de mercado",
+      "Agentes autônomos e benchmarks"
+    ],
+    "titulo": "IA em finanças e resiliência do Treasury redesenham prêmio de prazo"
+  },
+  {
     "data": "2026-12-24",
     "data_br": "24/12/2026",
     "tipo": "diaria",
