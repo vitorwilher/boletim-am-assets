@@ -1,5 +1,22 @@
 [
   {
+    "data": "2026-12-26",
+    "data_br": "26/12/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-26.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-26.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Inflação, juros e o aperto do Fed de Warsh",
+      "Brasil: fiscal frágil, Selic travada e economia aberta",
+      "Bolsa brasileira e Wall Street: o fiasco da carteira óbvia",
+      "IA como fator sistêmico em mercados",
+      "Agentes, modelos e o fim do \"modelo mais inteligente\"",
+      "Geopolítica, alinhamento e padrões de uso"
+    ],
+    "titulo": "Fed de Warsh sobe juros e trava Copom; capex de IA vira elo fraco"
+  },
+  {
     "data": "2026-12-25",
     "data_br": "25/12/2026",
     "tipo": "diaria",
@@ -175,22 +192,5 @@
       "Mercado de trabalho e produto"
     ],
     "titulo": "Núcleo do PCE resiste e Nvidia muda modelo para aluguel de GPUs"
-  },
-  {
-    "data": "2026-12-12",
-    "data_br": "12/12/2026",
-    "tipo": "semanal",
-    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-12.pdf",
-    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-12.mp3",
-    "duracao_min": 9,
-    "temas": [
-      "Super-quarta: Fed aperta, Copom segura",
-      "Pacote fiscal brasileiro e a nova equipe econômica",
-      "Cripto, criptografia e o susto de Wall Street",
-      "Capex de IA, M&A e o fim da fusão Musk",
-      "Amodei, Pessoa do Ano, e o novo mapa dos modelos",
-      "IA que aprende sozinha e o custo humano da adoção"
-    ],
-    "titulo": "Super-quarta global, pacote fiscal e o susto cripto pós-IA"
   }
 ]

@@ -1,5 +1,23 @@
 [
   {
+    "data": "2026-12-26",
+    "data_br": "26/12/2026",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-26.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-26.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Inflação, juros e o aperto do Fed de Warsh",
+      "Brasil: fiscal frágil, Selic travada e economia aberta",
+      "Bolsa brasileira e Wall Street: o fiasco da carteira óbvia",
+      "IA como fator sistêmico em mercados",
+      "Agentes, modelos e o fim do \"modelo mais inteligente\"",
+      "Geopolítica, alinhamento e padrões de uso"
+    ],
+    "titulo": "Fed de Warsh sobe juros e trava Copom; capex de IA vira elo fraco",
+    "numero": 39
+  },
+  {
     "data": "2026-12-25",
     "data_br": "25/12/2026",
     "tipo": "diaria",
