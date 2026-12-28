@@ -1,5 +1,21 @@
 [
   {
+    "data": "2026-12-28",
+    "data_br": "28/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-28.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-28.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Limites da IA em trading",
+      "Rótulo de IA em publicidade",
+      "Agentes e autoevolução",
+      "Forma versus conteúdo em ciência social"
+    ],
+    "titulo": "Limites da IA em trading e o custo de imagem do rótulo Made with AI",
+    "numero": 40
+  },
+  {
     "data": "2026-12-26",
     "data_br": "26/12/2026",
     "tipo": "semanal",

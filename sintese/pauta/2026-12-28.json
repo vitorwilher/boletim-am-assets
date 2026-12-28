@@ -1,0 +1,59 @@
+{
+  "data": "2026-12-28",
+  "edicao": "diaria-2026-12-28",
+  "gerado_em": "2026-12-28T10:15:04+00:00",
+  "completa": false,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-28.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-28.mp3",
+  "fatos": [
+    {
+      "fato": "Estudo no Journal of Marketing Analytics mostra que entre consumidores que percebem o aviso 'Made with AI', de 82% a 92% concluem que a marca é a principal beneficiada, não eles.",
+      "numero": "82% a 92%",
+      "fonte": "Castnews",
+      "data": "2026-08-01",
+      "categoria": "IA",
+      "gancho": "O rótulo 'Made with AI' no anúncio pode estar sabotando a própria marca que o exibe",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras mostrando a faixa de 82% a 92% de consumidores que percebem a empresa como principal beneficiada ao ver o aviso de IA"
+      }
+    },
+    {
+      "fato": "Novo working paper da NBER 'The Limits of AI Trading' (w36170), de Dou, Goldstein, Li e Yang, analisa quando estratégias de trading com IA deixam de escalar e passam a competir entre si, erodindo retorno.",
+      "numero": "w36170",
+      "fonte": "Triagem RePEc/NBER",
+      "data": "2026-12-01",
+      "categoria": "MER",
+      "gancho": "Até onde a IA consegue gerar alfa antes dos próprios algoritmos se canibalizarem",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo explicando restrições de liquidez, concorrência entre modelos e feedback de preços como limites estruturais do trading com IA"
+      }
+    },
+    {
+      "fato": "Síntese metodológica de Regression Discontinuity Designs assinada por Abadie, Angrist, Frandsen e Pischke foi publicada como NBER working paper w36203, cobrindo escolha de janela à inferência robusta.",
+      "numero": "w36203",
+      "fonte": "Triagem RePEc/NBER",
+      "data": "2026-12-01",
+      "categoria": "ECO",
+      "gancho": "Quando quatro dos maiores nomes da econometria aplicada decidem organizar o que virou boas práticas em RDD, vale ler",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Carrossel com os principais pontos do paper: escolha de janela, kernel, inferência robusta e aplicações em política macro"
+      }
+    },
+    {
+      "fato": "Lista do HuggingFace Daily Papers traz concentração atípica em 'recursive self-improvement', com três benchmarks no mesmo dia: RSIBench, Multivac-RSI e RSI-Galaxy, voltados a agentes que reescrevem o próprio arcabouço de execução.",
+      "numero": "3 benchmarks",
+      "fonte": "HuggingFace Daily Papers",
+      "data": "2026-12-28",
+      "categoria": "IA",
+      "gancho": "Três benchmarks de autoevolução de agentes aparecem no mesmo dia e o recado é claro sobre onde a pesquisa está indo",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa curta contrastando benchmarks estáticos com os novos benchmarks de recursive self-improvement e ambientes dinâmicos como o 3DGameAgentBench"
+      }
+    }
+  ],
+  "descartados": 1
+}
