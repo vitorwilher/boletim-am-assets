@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-29",
+  "edicao": "diaria-2026-12-29",
+  "gerado_em": "2026-12-29T10:15:02+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-29.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-29.mp3",
+  "fatos": [
+    {
+      "fato": "Startups chinesas de robótica captaram US$ 13,2 bilhões até setembro de 2026, contra US$ 12,1 bilhões nas americanas, mesmo com barreiras comerciais entre os dois países",
+      "numero": "US$ 13,2 bilhões / US$ 12,1 bilhões",
+      "fonte": "The Batch",
+      "data": "2026-12-29",
+      "categoria": "MER",
+      "gancho": "A corrida por robótica virou guerra de capital entre China e EUA em 2026",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Gráfico de barras comparando o volume investido em startups de robótica chinesas e americanas até setembro de 2026"
+      }
+    },
+    {
+      "fato": "O modelo de decisão Jev, da TypeSafe AI, igualou o GPT-6 Astra em tarefas estreitas rodando até 194x mais rápido e com 1/498 do custo",
+      "numero": "194x velocidade, 1/498 do custo",
+      "fonte": "The Batch",
+      "data": "2026-12-29",
+      "categoria": "IA",
+      "gancho": "Modelos pequenos e especializados começam a desafiar os LLMs de fronteira em tarefas específicas",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo explicando o que são decision models, como funciona o RLCD e o caso Jev vs GPT-6 Astra"
+      }
+    },
+    {
+      "fato": "Anthropic abriu o catálogo Claude Conjectures em biologia molecular com grants de até US$ 100 milhões para validação em laboratório",
+      "numero": "US$ 100 milhões",
+      "fonte": "The Batch",
+      "data": "2026-12-29",
+      "categoria": "IA",
+      "gancho": "O gargalo da IA em biologia deixou de ser computacional e virou o wet lab",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa curta contrastando a velocidade da geração de conjecturas por IA com a lentidão da validação experimental em laboratório"
+      }
+    },
+    {
+      "fato": "OpenAI dissolveu sua equipe autônoma de robótica em novembro de 2026 e passou a tratar robôs como aplicação direta dos modelos de fronteira; Meta comprou a Assured Robot Intelligence",
+      "numero": "novembro de 2026",
+      "fonte": "The Batch",
+      "data": "2026-12-29",
+      "categoria": "MER",
+      "gancho": "Por que a OpenAI desistiu de ter um time próprio de robótica justamente no auge do ciclo de capex em IA",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Debate em formato de contraste entre a estratégia da OpenAI de consolidar robótica nos modelos de fronteira e a aposta da Meta em adquirir a Assured Robot Intelligence"
+      }
+    },
+    {
+      "fato": "CmdStanR 1.0 foi oficialmente liberado, consolidando a interface R para Stan em modelagem bayesiana aplicada",
+      "numero": "versão 1.0",
+      "fonte": "Statistical Modeling",
+      "data": "2026-12-29",
+      "categoria": "DAD",
+      "gancho": "A principal ponte entre R e Stan chega à versão 1.0 depois de anos de uso em produção acadêmica",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Card anunciando o lançamento do CmdStanR 1.0 com destaque para o papel da ferramenta no fluxo bayesiano em R"
+      }
+    }
+  ],
+  "descartados": 2
+}

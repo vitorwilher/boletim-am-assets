@@ -1,5 +1,20 @@
 [
   {
+    "data": "2026-12-29",
+    "data_br": "29/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-29.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-29.mp3",
+    "duracao_min": 6,
+    "temas": [
+      "Capex em IA e risco de concentração",
+      "Modelos de decisão e o \"System 1\" da IA",
+      "Matemática, robótica e a reorganização dos laboratórios",
+      "Ferramentas e governança no uso de LLMs"
+    ],
+    "titulo": "Backlash a data centers vira risco precificável para capex de IA"
+  },
+  {
     "data": "2026-12-28",
     "data_br": "28/12/2026",
     "tipo": "diaria",
@@ -173,22 +188,5 @@
       "Governança e segurança da IA sobem de tom"
     ],
     "titulo": "Fiscal e câmbio pressionam; e o capex de IA some com o caixa da Oracle"
-  },
-  {
-    "data": "2026-12-15",
-    "data_br": "15/12/2026",
-    "tipo": "diaria",
-    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-15.pdf",
-    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-15.mp3",
-    "duracao_min": 6,
-    "temas": [
-      "Brasil atrás da média mundial",
-      "Política monetária no Chile e divergência modelo-mercado",
-      "Difusão da IA: dados da Anthropic",
-      "Produtividade em setores expostos à IA",
-      "Seguro de enchente e seleção adversa",
-      "História da visualização"
-    ],
-    "titulo": "IA eleva produtividade dos EUA e Copom chileno divide modelo e mercado"
   }
 ]
