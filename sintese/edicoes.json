@@ -1,5 +1,20 @@
 [
   {
+    "data": "2026-12-30",
+    "data_br": "30/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-30.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-30.mp3",
+    "duracao_min": 6,
+    "temas": [
+      "Política monetária e custo de crédito corporativo",
+      "Agentes em tempo real ganham tração",
+      "IA começa a pesar nos journals de economia",
+      "O que significa \"código disponível mediante solicitação\""
+    ],
+    "titulo": "Incerteza monetária amplifica choques em bonds; e limites da IA no trading"
+  },
+  {
     "data": "2026-12-29",
     "data_br": "29/12/2026",
     "tipo": "diaria",
@@ -171,22 +186,5 @@
       "Fluxos de trabalho com IA no desenvolvimento"
     ],
     "titulo": "BoE entre dados fracos e curva; e pessimismo de IA no colarinho branco"
-  },
-  {
-    "data": "2026-12-16",
-    "data_br": "16/12/2026",
-    "tipo": "diaria",
-    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-16.pdf",
-    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-16.mp3",
-    "duracao_min": 7,
-    "temas": [
-      "Brasil: fiscal pressiona, câmbio e inflação escalam",
-      "Mundo: BCE sobe, Japão eufórico, dívida global em alerta",
-      "Oracle entrega receita e queima US$ 24 bi de caixa",
-      "Anthropic entra no Nasdaq 100 e Petrobras perde preço-alvo",
-      "GPT 6.3 Astra e corrida de agentes nos dispositivos",
-      "Governança e segurança da IA sobem de tom"
-    ],
-    "titulo": "Fiscal e câmbio pressionam; e o capex de IA some com o caixa da Oracle"
   }
 ]

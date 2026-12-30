@@ -1,0 +1,47 @@
+{
+  "data": "2026-12-30",
+  "edicao": "diaria-2026-12-30",
+  "gerado_em": "2026-12-30T10:15:23+00:00",
+  "completa": false,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-30.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-30.mp3",
+  "fatos": [
+    {
+      "fato": "Paper de Dou, Goldstein, Li e Yang modela limites de performance e risco quando algoritmos dominam execução e descoberta de preços",
+      "numero": "w36170",
+      "fonte": "NBER",
+      "data": "2026-12-01",
+      "categoria": "MER",
+      "gancho": "Até onde vai o retorno de uma estratégia quando todo mundo roda o mesmo algoritmo",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa curta contrastando fronteira teórica de performance versus risco sistêmico de estratégias algorítmicas correlacionadas"
+      }
+    },
+    {
+      "fato": "Abadie, Angrist, Frandsen e Pischke publicam síntese de boas práticas para Regression Discontinuity Designs, do desenho à inferência",
+      "numero": "w36203",
+      "fonte": "NBER",
+      "data": "2026-12-01",
+      "categoria": "ECO",
+      "gancho": "Quatro dos nomes mais citados em econometria assinam o novo manual de RDD",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Roteiro em etapas do que o guia cobre: desenho, identificação, estimação e inferência em RDD"
+      }
+    },
+    {
+      "fato": "Paper NBER de Hermle, Jones e coautores mapeia como pesquisadores integram o Claude em atividades de descoberta científica",
+      "numero": "publicação de dezembro/2026",
+      "fonte": "RSS Papers",
+      "data": "2026-12-01",
+      "categoria": "IA",
+      "gancho": "Como cientistas estão de fato usando um LLM no dia a dia da pesquisa",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Infográfico com os principais usos declarados do Claude por pesquisadores segundo o paper"
+      }
+    }
+  ],
+  "descartados": 4
+}

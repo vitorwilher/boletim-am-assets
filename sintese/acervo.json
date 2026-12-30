@@ -1,5 +1,21 @@
 [
   {
+    "data": "2026-12-30",
+    "data_br": "30/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-30.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-30.mp3",
+    "duracao_min": 6,
+    "temas": [
+      "Política monetária e custo de crédito corporativo",
+      "Agentes em tempo real ganham tração",
+      "IA começa a pesar nos journals de economia",
+      "O que significa \"código disponível mediante solicitação\""
+    ],
+    "titulo": "Incerteza monetária amplifica choques em bonds; e limites da IA no trading",
+    "numero": 42
+  },
+  {
     "data": "2026-12-29",
     "data_br": "29/12/2026",
     "tipo": "diaria",
