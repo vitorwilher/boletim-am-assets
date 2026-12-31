@@ -1,5 +1,19 @@
 [
   {
+    "data": "2026-12-31",
+    "data_br": "31/12/2026",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-31.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-31.mp3",
+    "duracao_min": 7,
+    "temas": [
+      "Estresse em mercados de dívida soberana",
+      "Agentes, memória e autoaperfeiçoamento",
+      "Causalidade aplicada e revisões de método"
+    ],
+    "titulo": "Microestrutura da dívida soberana e agentes que reescrevem pesos"
+  },
+  {
     "data": "2026-12-30",
     "data_br": "30/12/2026",
     "tipo": "diaria",
@@ -169,22 +183,5 @@
       "Agentes mudam o jogo corporativo"
     ],
     "titulo": "Privilégio exorbitante via chips; e bear market nos bancos dos EUA"
-  },
-  {
-    "data": "2026-12-17",
-    "data_br": "17/12/2026",
-    "tipo": "diaria",
-    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-17.pdf",
-    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-17.mp3",
-    "duracao_min": 7,
-    "temas": [
-      "Bank of England entre dados e preço de mercado",
-      "EUA e Europa: atividade resiliente, inflação persistente",
-      "Brasil: pobreza, regulação de IA",
-      "Pessimismo trabalhista com IA",
-      "IA, sinalização e fraude acadêmica",
-      "Fluxos de trabalho com IA no desenvolvimento"
-    ],
-    "titulo": "BoE entre dados fracos e curva; e pessimismo de IA no colarinho branco"
   }
 ]

@@ -1,0 +1,83 @@
+{
+  "data": "2026-12-31",
+  "edicao": "diaria-2026-12-31",
+  "gerado_em": "2026-12-31T10:14:44+00:00",
+  "completa": true,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-31.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-31.mp3",
+  "fatos": [
+    {
+      "fato": "No Reino Unido, em setembro de 2022, fire sales de veículos alavancados ligados a fundos de pensão prolongaram o estresse até o Bank of England intervir comprando gilts",
+      "numero": "setembro de 2022",
+      "fonte": "FEDS Notes",
+      "data": "2026-12-31",
+      "categoria": "MAC",
+      "gancho": "Por que o estresse de gilts em 2022 só acabou quando o BoE entrou comprando",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Contraste narrativo entre Japão 2026 e Reino Unido 2022: dois choques de dívida soberana, dois desfechos distintos de microestrutura"
+      }
+    },
+    {
+      "fato": "Scott Cunningham encerra 2026 com balanço de 111 workshops e 10.275 participantes em inferência causal desde 2017",
+      "numero": "111 workshops; 10.275 participantes; desde 2017",
+      "fonte": "Scott's Mixtape Substack",
+      "data": "2026-12-30",
+      "categoria": "ECO",
+      "gancho": "Quanta gente passou por treinamento formal em inferência causal na última década",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Card com os números 111 workshops e 10.275 participantes desde 2017, destacando a escala da difusão de métodos causais"
+      }
+    },
+    {
+      "fato": "Cunningham anuncia projeto de transcrever e indexar com IA todas as Mixtape Sessions desde 2022, transformando aulas em leituras assistidas",
+      "numero": "desde 2022",
+      "fonte": "Scott's Mixtape Substack",
+      "data": "2026-12-30",
+      "categoria": "IA",
+      "gancho": "O que acontece quando todo o acervo de aulas de econometria vira texto indexado por LLM",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passos do fluxo: vídeo de aula, transcrição por IA, indexação, consulta via LLM para curadoria didática em causalidade"
+      }
+    },
+    {
+      "fato": "Paper de Abadie, Angrist, Frandsen e Pischke revisita o estado da arte em Regression Discontinuity Designs",
+      "numero": "NBER w36203; dezembro de 2026",
+      "fonte": "NBER",
+      "data": "2026-12-31",
+      "categoria": "ECO",
+      "gancho": "O que mudou no manual de RDD depois de quatro décadas de uso em avaliação de políticas",
+      "visual": {
+        "formato": "imagem",
+        "ideia": "Capa do working paper NBER w36203 com os quatro autores e tag Regression Discontinuity 2026"
+      }
+    },
+    {
+      "fato": "Paper em arXiv discute Difference-in-Differences quando a hipótese de tendências paralelas só vale condicional a covariadas",
+      "numero": "arXiv 2406.15288",
+      "fonte": "arXiv econ.EM",
+      "data": "2026-12-31",
+      "categoria": "ECO",
+      "gancho": "Quando tendências paralelas só valem sob condições, o DiD tradicional ainda serve",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo: hipótese de tendências paralelas, falha incondicional, ajuste por covariadas e implicações para avaliação de crédito e política fiscal regional"
+      }
+    },
+    {
+      "fato": "Paper \"Ruler-SI\" propõe validação adaptativa calibrada por ruído para loops de autoaperfeiçoamento de agentes de IA",
+      "numero": "publicado em 30/12",
+      "fonte": "HuggingFace Daily Papers",
+      "data": "2026-12-30",
+      "categoria": "IA",
+      "gancho": "Como saber se um agente que se autoaperfeiçoa está de fato melhorando e não só se enganando",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa curta sobre o gargalo de validação em loops de self-improvement e a proposta do Ruler-SI calibrado por ruído"
+      }
+    }
+  ],
+  "descartados": 1
+}

@@ -1,16 +1,15 @@
 {
-  "data": "2026-12-30",
-  "data_br": "30/12/2026",
+  "data": "2026-12-31",
+  "data_br": "31/12/2026",
   "tipo": "diaria",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-30.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-30.mp3",
-  "duracao_min": 6,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-31.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-31.mp3",
+  "duracao_min": 7,
   "temas": [
-    "Política monetária e custo de crédito corporativo",
-    "Agentes em tempo real ganham tração",
-    "IA começa a pesar nos journals de economia",
-    "O que significa \"código disponível mediante solicitação\""
+    "Estresse em mercados de dívida soberana",
+    "Agentes, memória e autoaperfeiçoamento",
+    "Causalidade aplicada e revisões de método"
   ],
-  "titulo": "Incerteza monetária amplifica choques em bonds; e limites da IA no trading",
-  "atualizado_em": "2026-12-30T10:15:24+00:00"
+  "titulo": "Microestrutura da dívida soberana e agentes que reescrevem pesos",
+  "atualizado_em": "2026-12-31T10:14:45+00:00"
 }
