@@ -1,5 +1,15 @@
 [
   {
+    "data": "2027-01-01",
+    "data_br": "01/01/2027",
+    "tipo": "diaria",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2027-01-01.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2027-01-01.mp3",
+    "duracao_min": 6,
+    "temas": [],
+    "titulo": "Capex de IA sob risco político e limites do trading algorítmico"
+  },
+  {
     "data": "2026-12-31",
     "data_br": "31/12/2026",
     "tipo": "diaria",
@@ -166,22 +176,5 @@
       "Agentes, uso do computador e segurança"
     ],
     "titulo": "Capex de IA, bear market nos bancos e aritmética fiscal de Camargo"
-  },
-  {
-    "data": "2026-12-18",
-    "data_br": "18/12/2026",
-    "tipo": "diaria",
-    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-18.pdf",
-    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-18.mp3",
-    "duracao_min": 7,
-    "temas": [
-      "Dólar, Treasuries e o circuito dos chips",
-      "Brasil, Fed e commodities",
-      "Bancos americanos em bear market",
-      "Renda fixa longa e luxo em queda",
-      "Consolidação em coding e capex bilionário",
-      "Agentes mudam o jogo corporativo"
-    ],
-    "titulo": "Privilégio exorbitante via chips; e bear market nos bancos dos EUA"
   }
 ]

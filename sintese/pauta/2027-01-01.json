@@ -1,0 +1,47 @@
+{
+  "data": "2027-01-01",
+  "edicao": "diaria-2027-01-01",
+  "gerado_em": "2027-01-01T10:14:28+00:00",
+  "completa": false,
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2027-01-01.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2027-01-01.mp3",
+  "fatos": [
+    {
+      "fato": "NBER publica sistematização de boas práticas em desenhos de regressão descontínua assinada por Abadie, Angrist, Frandsen e Pischke",
+      "numero": "w36203",
+      "fonte": "NBER",
+      "data": "2027-01-01",
+      "categoria": "ECO",
+      "gancho": "Avaliar política pública com regressão descontínua virou padrão, mas quase ninguém aplica direito",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Passo a passo visual de um desenho RDD: corte, janela, continuidade e teste de densidade, com gráfico clássico do salto na descontinuidade"
+      }
+    },
+    {
+      "fato": "Choi e Hong medem em novo paper do NBER a resistência local a data centers nos EUA e seu efeito sobre o pipeline de investimento em IA",
+      "numero": "w36180",
+      "fonte": "NBER",
+      "data": "2027-01-01",
+      "categoria": "MAC",
+      "gancho": "O gargalo do capex de IA pode não ser chip nem energia, e sim o vizinho do data center",
+      "visual": {
+        "formato": "reel",
+        "ideia": "Narrativa em contraste: de um lado, projeções bilionárias de capex em IA; de outro, manifestações locais contra novos data centers"
+      }
+    },
+    {
+      "fato": "Dou, Goldstein, Li e Yang modelam em paper do NBER até onde o trading por IA pode alocar capital antes de gerar fragilidade sistêmica",
+      "numero": "w36170",
+      "fonte": "NBER",
+      "data": "2027-01-01",
+      "categoria": "MER",
+      "gancho": "Existe um teto para quanto do mercado pode ser operado por agentes de IA sem quebrar a formação de preço",
+      "visual": {
+        "formato": "carrossel",
+        "ideia": "Explicação em três telas: o que é trading por IA, por que escala gera fragilidade e qual o limite teórico proposto pelos autores"
+      }
+    }
+  ],
+  "descartados": 0
+}

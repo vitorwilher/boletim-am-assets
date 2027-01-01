@@ -1,15 +1,11 @@
 {
-  "data": "2026-12-31",
-  "data_br": "31/12/2026",
+  "data": "2027-01-01",
+  "data_br": "01/01/2027",
   "tipo": "diaria",
-  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2026-12-31.pdf",
-  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2026-12-31.mp3",
-  "duracao_min": 7,
-  "temas": [
-    "Estresse em mercados de dívida soberana",
-    "Agentes, memória e autoaperfeiçoamento",
-    "Causalidade aplicada e revisões de método"
-  ],
-  "titulo": "Microestrutura da dívida soberana e agentes que reescrevem pesos",
-  "atualizado_em": "2026-12-31T10:14:45+00:00"
+  "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/diaria-2027-01-01.pdf",
+  "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-diario-2027-01-01.mp3",
+  "duracao_min": 6,
+  "temas": [],
+  "titulo": "Capex de IA sob risco político e limites do trading algorítmico",
+  "atualizado_em": "2027-01-01T10:14:29+00:00"
 }
