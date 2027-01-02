@@ -1,5 +1,23 @@
 [
   {
+    "data": "2027-01-02",
+    "data_br": "02/01/2027",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2027-01-02.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2027-01-02.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Liquidez e amplificação de estresse em dívida soberana",
+      "Capex de IA, data centers e os limites da alocação",
+      "Balanço de 2026: decisão, matemática e corpo físico",
+      "IA no fazer científico do dia a dia",
+      "Causalidade, choques de política monetária e spreads",
+      "IA como instrumento de ciência de dados aplicada"
+    ],
+    "titulo": "Liquidez soberana, capex de IA e limites do trading algorítmico",
+    "numero": 45
+  },
+  {
     "data": "2027-01-01",
     "data_br": "01/01/2027",
     "tipo": "diaria",

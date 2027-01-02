@@ -1,5 +1,22 @@
 [
   {
+    "data": "2027-01-02",
+    "data_br": "02/01/2027",
+    "tipo": "semanal",
+    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2027-01-02.pdf",
+    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2027-01-02.mp3",
+    "duracao_min": 10,
+    "temas": [
+      "Liquidez e amplificação de estresse em dívida soberana",
+      "Capex de IA, data centers e os limites da alocação",
+      "Balanço de 2026: decisão, matemática e corpo físico",
+      "IA no fazer científico do dia a dia",
+      "Causalidade, choques de política monetária e spreads",
+      "IA como instrumento de ciência de dados aplicada"
+    ],
+    "titulo": "Liquidez soberana, capex de IA e limites do trading algorítmico"
+  },
+  {
     "data": "2027-01-01",
     "data_br": "01/01/2027",
     "tipo": "diaria",
@@ -159,22 +176,5 @@
       "Agentes que controlam a tela"
     ],
     "titulo": "Dívida do G7 e os 5,2 tri escondidos no balanço da IA"
-  },
-  {
-    "data": "2026-12-19",
-    "data_br": "19/12/2026",
-    "tipo": "semanal",
-    "pdf": "https://vitorwilher.github.io/boletim-am-assets/digests/resumo-2026-12-19.pdf",
-    "podcast": "https://vitorwilher.github.io/boletim-am-assets/podcasts/podcast-2026-12-19.mp3",
-    "duracao_min": 10,
-    "temas": [
-      "Fiscal, juros globais e o custo de servir o mundo",
-      "Bancos centrais entre inflação persistente e atividade fraca",
-      "O capex de IA, o balanço oculto dos labs e o risco sistêmico",
-      "Brasil: Petrobras, bancos americanos em bear market e renda fixa volátil",
-      "Capacidades, benchmarks e a ilusão do progresso linear",
-      "Agentes, uso do computador e segurança"
-    ],
-    "titulo": "Capex de IA, bear market nos bancos e aritmética fiscal de Camargo"
   }
 ]
